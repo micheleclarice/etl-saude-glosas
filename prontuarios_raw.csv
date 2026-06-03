@@ -1,0 +1,501 @@
+id_prontuario,id_paciente,nome_paciente,idade,sexo,diagnostico_principal,convenio,procedimento,data_admissao,data_alta,dias_internacao,valor_cobrado,valor_glosado,status_glosa,auditado,cid10
+PRONT-00001,PAC-4657,Paciente 1,35,M,Fratura de Quadril,Bradesco Saúde,Exame de Imagem,2024-10-16,2024-10-20,4,1738.03,0.0,Aprovado,False,I10
+PRONT-00002,PAC-1434,Paciente 2,89,M,Fratura de Quadril,Amil,Internação,2023-01-31,2023-02-03,3,11322.58,0.0,Aprovado,False,J18
+PRONT-00003,PAC-6574,Paciente 3,53,M,DPOC,SulAmérica,Consulta Médica,2023-01-07,2023-02-01,25,40388.05,0.0,Aprovado,True,N18
+PRONT-00004,PAC-1711,Paciente 4,76,M,Infecção do Trato Urinário,Bradesco Saúde,Exame de Imagem,2023-04-10,2023-04-22,12,42450.97,0.0,Aprovado,False,N39
+PRONT-00005,PAC-2307,Paciente 5,47,M,Infecção do Trato Urinário,SulAmérica,Exame Laboratorial,2024-08-14,2024-08-21,7,35376.31,4590.59,Recurso Pendente,False,J44
+PRONT-00006,PAC-2169,Paciente 6,95,M,Fratura de Quadril,Particular,Internação,2024-01-15,2024-01-27,12,10870.6,0.0,Aprovado,True,S72
+PRONT-00007,PAC-4598,Paciente 7,59,M,DPOC,Bradesco Saúde,Home Care,2024-01-24,2024-02-02,9,49481.41,0.0,Aprovado,False,N18
+PRONT-00008,PAC-6155,Paciente 8,45,F,Infecção do Trato Urinário,Particular,Exame Laboratorial,2023-10-02,2023-10-05,3,10943.65,0.0,Aprovado,True,J18
+PRONT-00009,PAC-8019,Paciente 9,92,F,Pneumonia,Unimed,Internação,2023-05-23,2023-05-31,8,37376.95,0.0,Aprovado,False,E11
+PRONT-00010,PAC-7916,Paciente 10,94,M,Infecção do Trato Urinário,Amil,Exame de Imagem,2023-02-18,2023-03-18,28,5927.63,0.0,Aprovado,False,A41
+PRONT-00011,PAC-9797,Paciente 11,52,F,Diabetes Mellitus Tipo 2,SulAmérica,Exame Laboratorial,2023-09-15,2023-10-03,18,43108.6,13029.69,Recurso Aprovado,True,S72
+PRONT-00012,PAC-9201,Paciente 12,40,M,AVC Isquêmico,Particular,Exame de Imagem,2023-01-04,2023-01-28,24,43854.72,0.0,Aprovado,True,J44
+PRONT-00013,PAC-9689,Paciente 13,18,F,Insuficiência Renal Crônica,Bradesco Saúde,Consulta Médica,2024-01-18,2024-02-12,25,8496.68,0.0,Aprovado,False,J18
+PRONT-00014,PAC-2290,Paciente 14,28,F,Diabetes Mellitus Tipo 2,SUS,Home Care,2023-09-03,2023-09-05,2,12423.14,0.0,Aprovado,True,J44
+PRONT-00015,PAC-7932,Paciente 15,45,M,AVC Isquêmico,Amil,Fisioterapia,2024-11-06,2024-11-22,16,47369.01,11116.84,Recurso Aprovado,False,S72
+PRONT-00016,PAC-4770,Paciente 16,93,M,Hipertensão Arterial,Bradesco Saúde,Fisioterapia,2024-06-13,2024-06-28,15,6489.71,1092.41,Recurso Aprovado,True,I63
+PRONT-00017,PAC-9423,Paciente 17,48,F,Insuficiência Renal Crônica,Unimed,Exame de Imagem,2023-03-11,2023-04-09,29,2054.94,0.0,Aprovado,True,S72
+PRONT-00018,PAC-2545,Paciente 18,30,F,Pneumonia,Amil,Exame Laboratorial,2023-09-06,2023-10-02,26,23912.16,0.0,Aprovado,False,I10
+PRONT-00019,PAC-2790,Paciente 19,49,M,DPOC,SUS,Exame Laboratorial,2024-11-20,2024-12-11,21,49216.18,9396.23,Recurso Pendente,True,N18
+PRONT-00020,PAC-2235,Paciente 20,74,M,Hipertensão Arterial,Particular,Exame de Imagem,2023-07-07,2023-07-16,9,23400.09,0.0,Aprovado,True,E11
+PRONT-00021,PAC-7570,Paciente 21,25,M,Infecção do Trato Urinário,Bradesco Saúde,Exame Laboratorial,2023-08-31,2023-09-06,6,20617.5,0.0,Aprovado,False,S72
+PRONT-00022,PAC-8973,Paciente 22,37,M,AVC Isquêmico,Unimed,Consulta Médica,2023-10-20,2023-11-03,14,34981.28,0.0,Aprovado,True,N39
+PRONT-00023,PAC-9701,Paciente 23,38,M,Fratura de Quadril,Bradesco Saúde,Home Care,2023-02-28,2023-03-02,2,29416.79,0.0,Aprovado,True,E11
+PRONT-00024,PAC-5033,Paciente 24,92,M,Sepse,Bradesco Saúde,Exame Laboratorial,2024-09-01,2024-09-04,3,33923.02,3119.57,Recurso Aprovado,False,J18
+PRONT-00025,PAC-5915,Paciente 25,76,F,Diabetes Mellitus Tipo 2,Bradesco Saúde,Exame Laboratorial,2023-07-29,2023-08-20,22,35951.49,6777.76,Recurso Aprovado,True,E11
+PRONT-00026,PAC-5002,Paciente 26,65,F,Insuficiência Cardíaca,Amil,Home Care,2024-07-04,2024-07-11,7,25541.29,4397.01,Glosado,False,A41
+PRONT-00027,PAC-2697,Paciente 27,35,F,Diabetes Mellitus Tipo 2,Bradesco Saúde,Fisioterapia,2023-01-09,2023-01-31,22,40946.65,0.0,Aprovado,True,J18
+PRONT-00028,PAC-5325,Paciente 28,82,F,AVC Isquêmico,Bradesco Saúde,Consulta Médica,2023-10-16,2023-11-05,20,10926.17,0.0,Aprovado,False,J18
+PRONT-00029,PAC-8239,Paciente 29,88,F,Fratura de Quadril,Bradesco Saúde,Consulta Médica,2023-02-15,2023-02-16,1,17011.05,6684.14,Glosado,True,J44
+PRONT-00030,PAC-3426,Paciente 30,73,M,Hipertensão Arterial,SulAmérica,Cirurgia,2024-07-12,2024-07-14,2,41812.45,0.0,Aprovado,True,N39
+PRONT-00031,PAC-3532,Paciente 31,48,M,Insuficiência Cardíaca,Amil,Consulta Médica,2023-08-04,2023-08-26,22,12851.72,4151.63,Recurso Pendente,True,N39
+PRONT-00032,PAC-5065,Paciente 32,52,M,Diabetes Mellitus Tipo 2,Amil,Home Care,2024-02-26,2024-03-23,26,33660.4,0.0,Aprovado,True,S72
+PRONT-00033,PAC-6000,Paciente 33,47,M,Hipertensão Arterial,Particular,Internação,2023-08-16,2023-08-23,7,40921.04,0.0,Aprovado,False,N39
+PRONT-00034,PAC-6753,Paciente 34,83,F,Fratura de Quadril,SulAmérica,Consulta Médica,2023-10-13,2023-11-10,28,3936.33,0.0,Aprovado,True,J18
+PRONT-00035,PAC-2776,Paciente 35,94,F,Pneumonia,Particular,Home Care,2023-07-02,2023-07-21,19,48145.45,0.0,Aprovado,False,N18
+PRONT-00036,PAC-4114,Paciente 36,50,M,Infecção do Trato Urinário,Bradesco Saúde,Exame de Imagem,2024-09-12,2024-09-29,17,6224.47,0.0,Aprovado,True,N39
+PRONT-00037,PAC-6143,Paciente 37,33,F,Fratura de Quadril,SulAmérica,Fisioterapia,2024-03-17,2024-03-20,3,47469.29,0.0,Aprovado,False,N39
+PRONT-00038,PAC-3851,Paciente 38,90,F,Infecção do Trato Urinário,SUS,Home Care,2024-02-17,2024-03-11,23,15134.93,2983.95,Recurso Pendente,True,J18
+PRONT-00039,PAC-6279,Paciente 39,77,F,Insuficiência Renal Crônica,Particular,Internação,2023-10-21,2023-10-28,7,21779.46,0.0,Aprovado,False,J44
+PRONT-00040,PAC-6491,Paciente 40,29,M,AVC Isquêmico,Unimed,Home Care,2024-11-05,2024-11-08,3,14547.43,0.0,Aprovado,True,J44
+PRONT-00041,PAC-2193,Paciente 41,76,F,Sepse,Unimed,Fisioterapia,2023-01-26,2023-01-28,2,12619.71,0.0,Aprovado,False,S72
+PRONT-00042,PAC-2746,Paciente 42,72,M,Insuficiência Cardíaca,Particular,Exame de Imagem,2024-02-14,2024-02-22,8,7804.78,0.0,Aprovado,False,I10
+PRONT-00043,PAC-9702,Paciente 43,89,F,Insuficiência Renal Crônica,SUS,Home Care,2024-07-24,2024-08-01,8,45914.77,4438.52,Recurso Pendente,False,A41
+PRONT-00044,PAC-8373,Paciente 44,51,M,AVC Isquêmico,SUS,Exame Laboratorial,2024-04-01,2024-04-30,29,8378.32,0.0,Aprovado,True,J18
+PRONT-00045,PAC-2320,Paciente 45,35,M,DPOC,Amil,Fisioterapia,2024-03-26,2024-03-29,3,35820.47,6001.6,Recurso Aprovado,True,I63
+PRONT-00046,PAC-7812,Paciente 46,25,M,Infecção do Trato Urinário,Amil,Home Care,2023-03-07,2023-03-21,14,20676.17,0.0,Aprovado,True,N18
+PRONT-00047,PAC-7389,Paciente 47,71,M,Insuficiência Renal Crônica,Unimed,Cirurgia,2024-05-03,2024-05-04,1,47165.71,0.0,Aprovado,False,S72
+PRONT-00048,PAC-7624,Paciente 48,39,F,Insuficiência Cardíaca,SUS,Exame de Imagem,2023-01-30,2023-02-12,13,17138.41,0.0,Aprovado,True,N18
+PRONT-00049,PAC-3977,Paciente 49,24,F,Infecção do Trato Urinário,SulAmérica,Internação,2024-08-29,2024-09-17,19,33318.49,6664.18,Recurso Pendente,False,N39
+PRONT-00050,PAC-7906,Paciente 50,50,M,Insuficiência Renal Crônica,Bradesco Saúde,Fisioterapia,2023-12-12,2024-01-06,25,44042.18,0.0,Aprovado,True,N39
+PRONT-00051,PAC-1659,Paciente 51,21,M,DPOC,Bradesco Saúde,Exame de Imagem,2023-08-18,2023-09-08,21,3896.61,0.0,Aprovado,True,I63
+PRONT-00052,PAC-4571,Paciente 52,77,F,Pneumonia,Unimed,Exame de Imagem,2023-05-10,2023-05-26,16,33638.21,0.0,Aprovado,True,J44
+PRONT-00053,PAC-7149,Paciente 53,68,M,Diabetes Mellitus Tipo 2,SUS,Fisioterapia,2023-11-15,2023-11-19,4,29144.89,0.0,Aprovado,True,E11
+PRONT-00054,PAC-2983,Paciente 54,90,M,Pneumonia,SUS,Exame Laboratorial,2024-12-14,2025-01-08,25,15428.34,0.0,Aprovado,False,E11
+PRONT-00055,PAC-9031,Paciente 55,31,F,Pneumonia,Particular,Home Care,2024-06-02,2024-06-23,21,17390.94,0.0,Aprovado,False,J44
+PRONT-00056,PAC-5425,Paciente 56,86,F,Insuficiência Renal Crônica,Amil,Home Care,2024-03-21,2024-03-27,6,36822.87,0.0,Aprovado,False,N39
+PRONT-00057,PAC-8385,Paciente 57,49,F,Sepse,SUS,Fisioterapia,2023-09-09,2023-10-06,27,46763.78,0.0,Aprovado,False,N39
+PRONT-00058,PAC-6576,Paciente 58,53,F,Fratura de Quadril,Bradesco Saúde,Exame de Imagem,2023-01-30,2023-02-15,16,42622.17,5295.46,Recurso Pendente,True,E11
+PRONT-00059,PAC-4937,Paciente 59,78,F,Insuficiência Renal Crônica,Bradesco Saúde,Consulta Médica,2023-09-05,2023-09-29,24,20618.19,0.0,Aprovado,False,I63
+PRONT-00060,PAC-7046,Paciente 60,78,F,Infecção do Trato Urinário,Particular,Exame de Imagem,2024-02-19,2024-03-13,23,12543.61,0.0,Aprovado,False,N39
+PRONT-00061,PAC-2976,Paciente 61,42,F,Diabetes Mellitus Tipo 2,Particular,Exame de Imagem,2024-12-20,2025-01-04,15,13910.36,0.0,Aprovado,True,I63
+PRONT-00062,PAC-9595,Paciente 62,94,F,Diabetes Mellitus Tipo 2,Unimed,Cirurgia,2023-08-10,2023-09-03,24,24467.83,0.0,Aprovado,True,N39
+PRONT-00063,PAC-5494,Paciente 63,23,M,Fratura de Quadril,SulAmérica,Fisioterapia,2023-07-03,2023-07-13,10,1200.34,0.0,Aprovado,True,S72
+PRONT-00064,PAC-8843,Paciente 64,74,F,Insuficiência Cardíaca,Bradesco Saúde,Cirurgia,2023-04-16,2023-05-14,28,1107.14,0.0,Aprovado,False,E11
+PRONT-00065,PAC-1878,Paciente 65,37,M,Sepse,SulAmérica,Consulta Médica,2023-03-08,2023-03-21,13,24841.45,0.0,Aprovado,True,E11
+PRONT-00066,PAC-4697,Paciente 66,84,F,Insuficiência Renal Crônica,Amil,Cirurgia,2024-07-25,2024-08-19,25,21100.61,0.0,Aprovado,False,J18
+PRONT-00067,PAC-2625,Paciente 67,44,M,AVC Isquêmico,Particular,Consulta Médica,2024-08-05,2024-08-25,20,3481.4,0.0,Aprovado,True,I63
+PRONT-00068,PAC-8699,Paciente 68,55,M,DPOC,SulAmérica,Fisioterapia,2023-06-27,2023-07-15,18,4215.71,875.5,Recurso Aprovado,False,S72
+PRONT-00069,PAC-4241,Paciente 69,72,M,Fratura de Quadril,Unimed,Fisioterapia,2023-03-14,2023-04-05,22,12054.48,0.0,Aprovado,True,J18
+PRONT-00070,PAC-5728,Paciente 70,74,M,Insuficiência Renal Crônica,Particular,Cirurgia,2023-05-26,2023-05-29,3,3452.08,0.0,Aprovado,False,J18
+PRONT-00071,PAC-6280,Paciente 71,95,F,Hipertensão Arterial,Bradesco Saúde,Internação,2024-05-27,2024-06-14,18,24942.86,1595.13,Recurso Pendente,True,J18
+PRONT-00072,PAC-5557,Paciente 72,41,F,Insuficiência Renal Crônica,Bradesco Saúde,Exame Laboratorial,2024-08-13,2024-08-15,2,38273.9,8865.66,Recurso Pendente,False,N18
+PRONT-00073,PAC-6403,Paciente 73,70,F,AVC Isquêmico,Particular,Exame Laboratorial,2023-12-08,2023-12-19,11,33671.61,0.0,Aprovado,True,S72
+PRONT-00074,PAC-1018,Paciente 74,87,F,Infecção do Trato Urinário,Bradesco Saúde,Internação,2023-04-01,2023-04-12,11,12993.74,4163.09,Recurso Aprovado,False,S72
+PRONT-00075,PAC-8178,Paciente 75,80,M,Hipertensão Arterial,Particular,Exame de Imagem,2024-10-02,2024-10-17,15,38119.53,9233.57,Recurso Pendente,True,J44
+PRONT-00076,PAC-4681,Paciente 76,32,F,Diabetes Mellitus Tipo 2,Particular,Home Care,2023-11-15,2023-12-03,18,1176.89,0.0,Aprovado,True,S72
+PRONT-00077,PAC-8905,Paciente 77,78,M,Insuficiência Renal Crônica,SUS,Internação,2023-10-26,2023-11-12,17,35417.88,0.0,Aprovado,False,I63
+PRONT-00078,PAC-6568,Paciente 78,82,F,Hipertensão Arterial,SulAmérica,Fisioterapia,2024-09-05,2024-09-22,17,37441.48,2786.9,Recurso Pendente,False,S72
+PRONT-00079,PAC-9903,Paciente 79,66,F,Pneumonia,Unimed,Fisioterapia,2023-06-02,2023-06-17,15,27159.74,0.0,Aprovado,True,N18
+PRONT-00080,PAC-7246,Paciente 80,67,M,Insuficiência Renal Crônica,Bradesco Saúde,Internação,2023-08-28,2023-09-25,28,38889.45,12080.88,Recurso Aprovado,False,E11
+PRONT-00081,PAC-3361,Paciente 81,70,M,Diabetes Mellitus Tipo 2,Amil,Home Care,2024-03-26,2024-03-30,4,26534.58,0.0,Aprovado,False,N39
+PRONT-00082,PAC-9742,Paciente 82,66,F,Insuficiência Renal Crônica,SUS,Consulta Médica,2024-09-30,2024-10-23,23,20175.42,3328.9,Recurso Aprovado,True,I63
+PRONT-00083,PAC-2480,Paciente 83,73,M,Diabetes Mellitus Tipo 2,Amil,Internação,2024-10-08,2024-10-30,22,46085.99,0.0,Aprovado,False,I10
+PRONT-00084,PAC-7141,Paciente 84,73,M,DPOC,SUS,Exame Laboratorial,2023-02-17,2023-02-28,11,39909.1,0.0,Aprovado,True,J44
+PRONT-00085,PAC-4945,Paciente 85,81,M,DPOC,Amil,Fisioterapia,2023-06-29,2023-07-02,3,30669.84,0.0,Aprovado,False,S72
+PRONT-00086,PAC-5712,Paciente 86,87,M,Diabetes Mellitus Tipo 2,Amil,Cirurgia,2023-09-19,2023-10-11,22,965.17,0.0,Aprovado,False,N18
+PRONT-00087,PAC-7302,Paciente 87,79,M,DPOC,Amil,Exame de Imagem,2024-12-07,2024-12-16,9,23113.37,0.0,Aprovado,False,J18
+PRONT-00088,PAC-7484,Paciente 88,53,M,Sepse,Particular,Home Care,2024-12-17,2024-12-27,10,1586.01,0.0,Aprovado,True,S72
+PRONT-00089,PAC-6772,Paciente 89,46,M,Sepse,SulAmérica,Fisioterapia,2023-10-21,2023-11-15,25,40043.58,0.0,Aprovado,True,E11
+PRONT-00090,PAC-1546,Paciente 90,92,F,Insuficiência Cardíaca,Bradesco Saúde,Cirurgia,2024-10-04,2024-10-25,21,2451.42,0.0,Aprovado,False,N18
+PRONT-00091,PAC-6994,Paciente 91,85,F,Insuficiência Cardíaca,SulAmérica,Home Care,2023-06-29,2023-07-06,7,7041.91,0.0,Aprovado,False,J18
+PRONT-00092,PAC-3306,Paciente 92,46,F,Fratura de Quadril,SulAmérica,Consulta Médica,2023-12-13,2024-01-08,26,6200.9,0.0,Aprovado,False,I10
+PRONT-00093,PAC-5295,Paciente 93,92,F,Pneumonia,Bradesco Saúde,Fisioterapia,2023-09-28,2023-10-16,18,6617.64,0.0,Aprovado,True,S72
+PRONT-00094,PAC-4626,Paciente 94,26,F,AVC Isquêmico,Particular,Exame Laboratorial,2023-01-26,2023-02-15,20,44269.62,0.0,Aprovado,True,J44
+PRONT-00095,PAC-2592,Paciente 95,48,M,Infecção do Trato Urinário,Amil,Cirurgia,2023-02-16,2023-02-18,2,15566.05,0.0,Aprovado,False,J44
+PRONT-00096,PAC-7686,Paciente 96,53,M,Pneumonia,Unimed,Exame Laboratorial,2024-02-29,2024-03-21,21,5401.57,0.0,Aprovado,False,I63
+PRONT-00097,PAC-6876,Paciente 97,25,F,AVC Isquêmico,Unimed,Consulta Médica,2024-01-07,2024-01-11,4,49055.92,0.0,Aprovado,False,E11
+PRONT-00098,PAC-1349,Paciente 98,24,F,DPOC,Unimed,Home Care,2024-11-09,2024-11-16,7,32264.37,0.0,Aprovado,True,E11
+PRONT-00099,PAC-4817,Paciente 99,60,M,Sepse,Bradesco Saúde,Cirurgia,2024-07-21,2024-07-28,7,29525.96,0.0,Aprovado,True,J44
+PRONT-00100,PAC-1243,Paciente 100,63,M,Sepse,SulAmérica,Consulta Médica,2024-07-07,2024-07-16,9,40026.43,14139.61,Glosado,True,J18
+PRONT-00101,PAC-2041,Paciente 101,78,F,Pneumonia,SUS,Exame de Imagem,2023-02-23,2023-02-28,5,37215.04,0.0,Aprovado,True,S72
+PRONT-00102,PAC-9543,Paciente 102,56,F,Hipertensão Arterial,Bradesco Saúde,Exame Laboratorial,2024-05-30,2024-06-07,8,47298.07,15330.7,Recurso Aprovado,False,N18
+PRONT-00103,PAC-2204,Paciente 103,28,F,Sepse,Unimed,Consulta Médica,2024-12-03,2024-12-07,4,24768.31,0.0,Aprovado,True,J18
+PRONT-00104,PAC-7240,Paciente 104,94,F,Insuficiência Renal Crônica,SUS,Exame de Imagem,2024-10-01,2024-10-22,21,29475.55,0.0,Aprovado,False,E11
+PRONT-00105,PAC-4522,Paciente 105,73,F,DPOC,Amil,Cirurgia,2024-12-19,2024-12-23,4,42713.24,0.0,Aprovado,False,N18
+PRONT-00106,PAC-5176,Paciente 106,65,M,Insuficiência Renal Crônica,Bradesco Saúde,Consulta Médica,2024-03-01,2024-03-25,24,5206.75,0.0,Aprovado,True,E11
+PRONT-00107,PAC-3131,Paciente 107,89,M,Sepse,SUS,Exame de Imagem,2024-03-18,2024-03-22,4,37357.15,0.0,Aprovado,False,E11
+PRONT-00108,PAC-7929,Paciente 108,24,F,Sepse,SulAmérica,Cirurgia,2024-02-25,2024-03-08,12,43743.56,0.0,Aprovado,True,A41
+PRONT-00109,PAC-7022,Paciente 109,32,F,Sepse,Unimed,Home Care,2023-08-06,2023-08-11,5,33008.45,2900.66,Recurso Aprovado,False,A41
+PRONT-00110,PAC-5381,Paciente 110,21,M,AVC Isquêmico,Particular,Home Care,2024-09-28,2024-10-18,20,33911.35,0.0,Aprovado,False,N39
+PRONT-00111,PAC-3324,Paciente 111,21,M,Fratura de Quadril,Unimed,Exame Laboratorial,2023-12-26,2023-12-27,1,9479.58,2654.95,Glosado,False,S72
+PRONT-00112,PAC-2391,Paciente 112,24,M,Insuficiência Cardíaca,SUS,Consulta Médica,2023-12-16,2023-12-22,6,18817.63,0.0,Aprovado,True,J18
+PRONT-00113,PAC-7785,Paciente 113,52,M,Fratura de Quadril,Bradesco Saúde,Cirurgia,2024-03-29,2024-04-20,22,21488.73,0.0,Aprovado,False,E11
+PRONT-00114,PAC-6053,Paciente 114,23,M,Infecção do Trato Urinário,SUS,Consulta Médica,2023-10-18,2023-11-09,22,34085.07,0.0,Aprovado,True,I63
+PRONT-00115,PAC-5742,Paciente 115,59,M,Hipertensão Arterial,Amil,Fisioterapia,2023-11-05,2023-11-12,7,38483.8,0.0,Aprovado,False,J44
+PRONT-00116,PAC-6802,Paciente 116,27,F,Hipertensão Arterial,Amil,Consulta Médica,2023-05-13,2023-05-26,13,26862.83,6596.26,Recurso Aprovado,False,E11
+PRONT-00117,PAC-7843,Paciente 117,55,M,Infecção do Trato Urinário,Bradesco Saúde,Cirurgia,2023-11-17,2023-12-06,19,21749.57,0.0,Aprovado,True,S72
+PRONT-00118,PAC-2734,Paciente 118,49,F,Sepse,Amil,Exame de Imagem,2024-12-07,2025-01-06,30,18411.71,0.0,Aprovado,True,N18
+PRONT-00119,PAC-3754,Paciente 119,27,M,Fratura de Quadril,SUS,Internação,2023-11-14,2023-12-08,24,17305.91,0.0,Aprovado,False,N39
+PRONT-00120,PAC-3504,Paciente 120,27,M,Insuficiência Renal Crônica,Amil,Home Care,2024-10-22,2024-11-18,27,7810.65,1090.28,Glosado,False,N39
+PRONT-00121,PAC-5500,Paciente 121,93,M,Pneumonia,SUS,Consulta Médica,2024-10-04,2024-10-15,11,7972.39,1632.53,Recurso Pendente,False,S72
+PRONT-00122,PAC-2257,Paciente 122,29,F,Insuficiência Renal Crônica,SUS,Exame de Imagem,2024-04-07,2024-04-09,2,3316.06,0.0,Aprovado,True,S72
+PRONT-00123,PAC-9214,Paciente 123,37,M,Insuficiência Renal Crônica,Bradesco Saúde,Home Care,2024-08-08,2024-08-29,21,9817.85,0.0,Aprovado,False,E11
+PRONT-00124,PAC-9586,Paciente 124,84,M,Pneumonia,SulAmérica,Cirurgia,2024-05-31,2024-06-21,21,9041.67,1837.41,Recurso Pendente,False,N18
+PRONT-00125,PAC-6482,Paciente 125,26,F,Diabetes Mellitus Tipo 2,SUS,Fisioterapia,2023-12-13,2024-01-04,22,30095.35,0.0,Aprovado,False,J18
+PRONT-00126,PAC-3463,Paciente 126,60,M,Sepse,Particular,Internação,2023-09-16,2023-10-10,24,42652.53,0.0,Aprovado,False,J18
+PRONT-00127,PAC-6072,Paciente 127,89,F,Pneumonia,Unimed,Fisioterapia,2024-11-02,2024-11-25,23,33275.69,9919.21,Glosado,True,N18
+PRONT-00128,PAC-4509,Paciente 128,61,F,DPOC,Unimed,Internação,2024-06-04,2024-06-16,12,1402.41,0.0,Aprovado,True,E11
+PRONT-00129,PAC-9843,Paciente 129,85,M,Pneumonia,SUS,Internação,2023-10-30,2023-11-27,28,39511.95,0.0,Aprovado,False,J44
+PRONT-00130,PAC-3712,Paciente 130,74,M,Infecção do Trato Urinário,SulAmérica,Fisioterapia,2023-06-16,2023-06-22,6,41651.58,0.0,Aprovado,True,S72
+PRONT-00131,PAC-4833,Paciente 131,86,M,AVC Isquêmico,Amil,Home Care,2024-09-17,2024-09-27,10,37743.36,0.0,Aprovado,True,N39
+PRONT-00132,PAC-5616,Paciente 132,66,F,Insuficiência Cardíaca,Unimed,Home Care,2024-11-25,2024-12-14,19,49229.77,0.0,Aprovado,True,J18
+PRONT-00133,PAC-2680,Paciente 133,84,M,AVC Isquêmico,Bradesco Saúde,Home Care,2023-02-23,2023-03-16,21,24289.24,0.0,Aprovado,True,J18
+PRONT-00134,PAC-2502,Paciente 134,46,F,Pneumonia,Bradesco Saúde,Exame Laboratorial,2024-04-05,2024-05-04,29,25910.96,0.0,Aprovado,True,N18
+PRONT-00135,PAC-7142,Paciente 135,46,M,Pneumonia,Bradesco Saúde,Home Care,2024-05-29,2024-06-10,12,12171.01,0.0,Aprovado,False,J44
+PRONT-00136,PAC-3273,Paciente 136,78,F,Sepse,Bradesco Saúde,Consulta Médica,2023-05-21,2023-05-23,2,14700.53,0.0,Aprovado,True,J18
+PRONT-00137,PAC-9647,Paciente 137,72,M,AVC Isquêmico,Unimed,Cirurgia,2023-08-09,2023-09-05,27,7901.22,0.0,Aprovado,True,I10
+PRONT-00138,PAC-2029,Paciente 138,32,F,Sepse,SUS,Consulta Médica,2023-09-02,2023-09-16,14,32128.11,0.0,Aprovado,True,J44
+PRONT-00139,PAC-7825,Paciente 139,41,M,Fratura de Quadril,SulAmérica,Consulta Médica,2023-10-26,2023-11-09,14,577.43,0.0,Aprovado,True,N18
+PRONT-00140,PAC-5155,Paciente 140,20,F,Diabetes Mellitus Tipo 2,SulAmérica,Internação,2024-04-26,2024-04-28,2,31965.7,0.0,Aprovado,True,N39
+PRONT-00141,PAC-3868,Paciente 141,77,F,Insuficiência Cardíaca,Unimed,Consulta Médica,2023-05-17,2023-05-19,2,17938.8,0.0,Aprovado,False,I10
+PRONT-00142,PAC-9444,Paciente 142,68,F,AVC Isquêmico,Bradesco Saúde,Home Care,2023-10-28,2023-11-04,7,2668.41,172.56,Recurso Pendente,True,J18
+PRONT-00143,PAC-6438,Paciente 143,52,M,Pneumonia,Amil,Exame Laboratorial,2024-01-01,2024-01-29,28,39151.66,0.0,Aprovado,False,N18
+PRONT-00144,PAC-9507,Paciente 144,52,M,Infecção do Trato Urinário,Bradesco Saúde,Exame Laboratorial,2023-12-14,2023-12-20,6,25062.06,0.0,Aprovado,True,A41
+PRONT-00145,PAC-5843,Paciente 145,57,F,Sepse,Particular,Exame Laboratorial,2023-10-28,2023-11-08,11,5578.6,0.0,Aprovado,True,S72
+PRONT-00146,PAC-6776,Paciente 146,73,F,Hipertensão Arterial,Bradesco Saúde,Fisioterapia,2023-12-26,2024-01-10,15,2596.58,0.0,Aprovado,False,N39
+PRONT-00147,PAC-8179,Paciente 147,22,M,Diabetes Mellitus Tipo 2,Unimed,Home Care,2024-06-09,2024-07-05,26,37619.95,2291.03,Recurso Aprovado,False,N39
+PRONT-00148,PAC-7095,Paciente 148,74,M,Sepse,Unimed,Exame de Imagem,2024-01-28,2024-02-16,19,2103.07,436.33,Recurso Pendente,False,N18
+PRONT-00149,PAC-1424,Paciente 149,41,F,Fratura de Quadril,Amil,Exame de Imagem,2023-11-18,2023-12-09,21,14295.14,0.0,Aprovado,True,J18
+PRONT-00150,PAC-5678,Paciente 150,80,M,Diabetes Mellitus Tipo 2,Unimed,Home Care,2023-09-24,2023-10-17,23,22590.52,0.0,Aprovado,True,S72
+PRONT-00151,PAC-6236,Paciente 151,62,M,Fratura de Quadril,SUS,Cirurgia,2023-06-26,2023-07-25,29,35811.81,0.0,Aprovado,False,J44
+PRONT-00152,PAC-6922,Paciente 152,83,M,Diabetes Mellitus Tipo 2,Unimed,Home Care,2024-12-29,2025-01-21,23,46402.56,0.0,Aprovado,True,I63
+PRONT-00153,PAC-8657,Paciente 153,88,M,Sepse,Bradesco Saúde,Consulta Médica,2024-05-20,2024-05-21,1,18364.38,0.0,Aprovado,False,N18
+PRONT-00154,PAC-2208,Paciente 154,34,F,Diabetes Mellitus Tipo 2,Amil,Exame Laboratorial,2024-05-05,2024-05-22,17,20834.36,0.0,Aprovado,False,J44
+PRONT-00155,PAC-3114,Paciente 155,73,M,Diabetes Mellitus Tipo 2,SUS,Internação,2024-07-18,2024-08-08,21,29595.41,0.0,Aprovado,False,J44
+PRONT-00156,PAC-5653,Paciente 156,28,F,DPOC,Particular,Exame de Imagem,2023-06-15,2023-06-26,11,46769.52,17848.14,Recurso Aprovado,False,J44
+PRONT-00157,PAC-3526,Paciente 157,39,F,Sepse,Bradesco Saúde,Home Care,2024-10-02,2024-10-12,10,30914.2,8481.17,Recurso Aprovado,True,E11
+PRONT-00158,PAC-4453,Paciente 158,91,F,Sepse,Particular,Consulta Médica,2023-02-16,2023-03-09,21,38665.61,0.0,Aprovado,False,A41
+PRONT-00159,PAC-7653,Paciente 159,56,F,Diabetes Mellitus Tipo 2,Particular,Consulta Médica,2023-10-24,2023-11-14,21,47854.18,0.0,Aprovado,True,S72
+PRONT-00160,PAC-3353,Paciente 160,58,F,Pneumonia,Amil,Internação,2024-03-01,2024-03-17,16,23489.89,0.0,Aprovado,False,A41
+PRONT-00161,PAC-5382,Paciente 161,75,M,Insuficiência Cardíaca,Bradesco Saúde,Consulta Médica,2024-07-29,2024-08-02,4,16296.24,0.0,Aprovado,False,N18
+PRONT-00162,PAC-3616,Paciente 162,59,F,DPOC,Unimed,Exame Laboratorial,2024-09-22,2024-10-06,14,12789.38,0.0,Aprovado,False,S72
+PRONT-00163,PAC-9281,Paciente 163,76,M,DPOC,SUS,Cirurgia,2023-11-12,2023-11-28,16,1647.23,0.0,Aprovado,True,I10
+PRONT-00164,PAC-8710,Paciente 164,54,M,Diabetes Mellitus Tipo 2,Amil,Internação,2023-10-16,2023-11-01,16,30077.18,0.0,Aprovado,False,N39
+PRONT-00165,PAC-5728,Paciente 165,27,F,Fratura de Quadril,Amil,Home Care,2024-02-17,2024-02-29,12,2739.5,675.66,Recurso Pendente,False,E11
+PRONT-00166,PAC-6555,Paciente 166,89,F,Insuficiência Cardíaca,Unimed,Exame de Imagem,2023-05-12,2023-05-16,4,19998.23,0.0,Aprovado,False,A41
+PRONT-00167,PAC-8761,Paciente 167,84,F,Insuficiência Cardíaca,SUS,Exame de Imagem,2023-02-11,2023-02-13,2,2426.24,0.0,Aprovado,True,N39
+PRONT-00168,PAC-5902,Paciente 168,93,F,Fratura de Quadril,SUS,Exame de Imagem,2024-09-19,2024-09-30,11,8543.85,0.0,Aprovado,False,J18
+PRONT-00169,PAC-2795,Paciente 169,71,F,Hipertensão Arterial,SUS,Exame Laboratorial,2024-05-01,2024-05-28,27,1323.53,0.0,Aprovado,False,I63
+PRONT-00170,PAC-7229,Paciente 170,36,M,Hipertensão Arterial,SUS,Fisioterapia,2023-02-22,2023-03-13,19,24282.21,0.0,Aprovado,True,I63
+PRONT-00171,PAC-9221,Paciente 171,78,M,Insuficiência Cardíaca,SUS,Internação,2023-01-20,2023-02-04,15,16027.78,4674.9,Recurso Pendente,False,S72
+PRONT-00172,PAC-9950,Paciente 172,63,F,Sepse,Amil,Internação,2024-06-22,2024-07-05,13,16030.75,5919.25,Recurso Pendente,True,J18
+PRONT-00173,PAC-5876,Paciente 173,54,M,Insuficiência Renal Crônica,SulAmérica,Exame Laboratorial,2024-07-25,2024-08-04,10,11630.92,0.0,Aprovado,False,A41
+PRONT-00174,PAC-7220,Paciente 174,68,F,Insuficiência Cardíaca,SulAmérica,Consulta Médica,2023-10-08,2023-10-18,10,6532.77,0.0,Aprovado,False,E11
+PRONT-00175,PAC-8849,Paciente 175,45,M,Fratura de Quadril,SulAmérica,Exame de Imagem,2023-12-21,2024-01-20,30,22397.62,0.0,Aprovado,False,J44
+PRONT-00176,PAC-4697,Paciente 176,47,M,Diabetes Mellitus Tipo 2,Amil,Cirurgia,2023-04-22,2023-05-12,20,37174.1,2519.21,Recurso Aprovado,False,E11
+PRONT-00177,PAC-3587,Paciente 177,70,F,Insuficiência Renal Crônica,Particular,Internação,2024-11-28,2024-12-23,25,7304.62,0.0,Aprovado,False,N39
+PRONT-00178,PAC-4804,Paciente 178,86,M,Insuficiência Cardíaca,Amil,Home Care,2023-10-20,2023-11-10,21,3428.55,0.0,Aprovado,True,I10
+PRONT-00179,PAC-5742,Paciente 179,22,M,AVC Isquêmico,SUS,Exame de Imagem,2024-02-11,2024-03-08,26,25021.5,0.0,Aprovado,True,N39
+PRONT-00180,PAC-9092,Paciente 180,35,F,AVC Isquêmico,Unimed,Home Care,2023-10-19,2023-11-03,15,49460.42,0.0,Aprovado,True,N39
+PRONT-00181,PAC-4050,Paciente 181,19,F,AVC Isquêmico,SUS,Fisioterapia,2023-06-16,2023-07-10,24,23216.27,0.0,Aprovado,True,J44
+PRONT-00182,PAC-8007,Paciente 182,83,F,Diabetes Mellitus Tipo 2,Amil,Fisioterapia,2024-09-17,2024-10-15,28,32116.93,0.0,Aprovado,True,J44
+PRONT-00183,PAC-8319,Paciente 183,52,F,AVC Isquêmico,SUS,Fisioterapia,2023-05-24,2023-06-09,16,16518.28,2333.62,Glosado,True,J18
+PRONT-00184,PAC-3616,Paciente 184,69,F,Diabetes Mellitus Tipo 2,Particular,Cirurgia,2024-10-31,2024-11-12,12,34792.05,3179.25,Recurso Pendente,False,I63
+PRONT-00185,PAC-7121,Paciente 185,71,F,Fratura de Quadril,Particular,Home Care,2023-08-13,2023-08-18,5,24170.0,0.0,Aprovado,True,I63
+PRONT-00186,PAC-9609,Paciente 186,75,F,Diabetes Mellitus Tipo 2,SUS,Consulta Médica,2024-11-27,2024-12-22,25,29992.82,0.0,Aprovado,True,A41
+PRONT-00187,PAC-8239,Paciente 187,32,M,Sepse,Amil,Consulta Médica,2024-06-01,2024-06-08,7,28848.73,4755.46,Recurso Aprovado,False,I10
+PRONT-00188,PAC-1945,Paciente 188,89,F,AVC Isquêmico,Particular,Consulta Médica,2024-04-09,2024-04-14,5,25905.77,0.0,Aprovado,False,J18
+PRONT-00189,PAC-2044,Paciente 189,87,M,Diabetes Mellitus Tipo 2,Amil,Consulta Médica,2023-01-04,2023-01-28,24,11286.11,2237.97,Recurso Aprovado,False,N18
+PRONT-00190,PAC-7887,Paciente 190,65,F,Insuficiência Renal Crônica,Amil,Exame Laboratorial,2023-07-04,2023-07-29,25,7203.73,0.0,Aprovado,True,A41
+PRONT-00191,PAC-9664,Paciente 191,34,M,Hipertensão Arterial,Bradesco Saúde,Cirurgia,2023-05-17,2023-06-07,21,43084.19,17125.81,Recurso Pendente,False,A41
+PRONT-00192,PAC-5516,Paciente 192,42,M,Hipertensão Arterial,Particular,Exame Laboratorial,2024-03-10,2024-03-28,18,19274.19,4071.07,Glosado,True,I63
+PRONT-00193,PAC-1797,Paciente 193,49,M,Infecção do Trato Urinário,Amil,Internação,2023-07-31,2023-08-03,3,5494.39,1424.28,Recurso Aprovado,True,I10
+PRONT-00194,PAC-6224,Paciente 194,91,F,DPOC,SulAmérica,Internação,2023-05-24,2023-06-10,17,49677.43,18417.36,Recurso Aprovado,True,N18
+PRONT-00195,PAC-3869,Paciente 195,72,F,Hipertensão Arterial,SulAmérica,Fisioterapia,2023-11-04,2023-11-13,9,3517.4,0.0,Aprovado,False,A41
+PRONT-00196,PAC-8758,Paciente 196,48,M,AVC Isquêmico,Particular,Internação,2023-11-23,2023-12-16,23,21108.07,3836.63,Recurso Aprovado,False,I10
+PRONT-00197,PAC-3196,Paciente 197,67,M,AVC Isquêmico,Unimed,Cirurgia,2024-07-29,2024-08-12,14,48405.42,0.0,Aprovado,True,S72
+PRONT-00198,PAC-1844,Paciente 198,52,F,Sepse,SUS,Consulta Médica,2024-01-15,2024-01-18,3,27013.96,0.0,Aprovado,True,I63
+PRONT-00199,PAC-5967,Paciente 199,19,M,DPOC,Particular,Consulta Médica,2024-08-24,2024-09-17,24,33736.8,4153.38,Recurso Pendente,False,I63
+PRONT-00200,PAC-4921,Paciente 200,88,F,AVC Isquêmico,Amil,Exame Laboratorial,2024-12-13,2025-01-02,20,35336.54,0.0,Aprovado,False,J18
+PRONT-00201,PAC-2615,Paciente 201,78,F,DPOC,SulAmérica,Cirurgia,2023-09-25,2023-10-07,12,25884.42,0.0,Aprovado,False,I10
+PRONT-00202,PAC-7841,Paciente 202,55,M,DPOC,SulAmérica,Internação,2024-07-30,2024-08-27,28,11453.07,1617.99,Recurso Aprovado,False,I63
+PRONT-00203,PAC-5216,Paciente 203,80,F,Insuficiência Renal Crônica,Unimed,Fisioterapia,2024-05-26,2024-06-13,18,32903.09,0.0,Aprovado,False,J44
+PRONT-00204,PAC-1962,Paciente 204,85,M,Diabetes Mellitus Tipo 2,Particular,Consulta Médica,2023-05-24,2023-06-17,24,27554.04,9954.66,Recurso Aprovado,True,N18
+PRONT-00205,PAC-9285,Paciente 205,76,F,Hipertensão Arterial,SUS,Fisioterapia,2023-05-21,2023-06-17,27,31719.73,3262.7,Glosado,False,S72
+PRONT-00206,PAC-1274,Paciente 206,85,F,Fratura de Quadril,SulAmérica,Consulta Médica,2023-01-17,2023-01-18,1,26844.52,0.0,Aprovado,False,J44
+PRONT-00207,PAC-5135,Paciente 207,63,F,Infecção do Trato Urinário,Bradesco Saúde,Cirurgia,2023-04-20,2023-05-20,30,5267.54,617.23,Recurso Aprovado,False,S72
+PRONT-00208,PAC-1519,Paciente 208,29,F,Infecção do Trato Urinário,Amil,Exame de Imagem,2024-08-01,2024-08-09,8,49516.54,14330.81,Glosado,False,I10
+PRONT-00209,PAC-6427,Paciente 209,90,M,Fratura de Quadril,Bradesco Saúde,Internação,2024-10-14,2024-10-15,1,35290.83,12205.88,Recurso Aprovado,True,S72
+PRONT-00210,PAC-5593,Paciente 210,87,M,Insuficiência Cardíaca,SulAmérica,Consulta Médica,2023-10-05,2023-10-07,2,46245.88,0.0,Aprovado,True,J44
+PRONT-00211,PAC-7375,Paciente 211,87,F,Infecção do Trato Urinário,Particular,Internação,2024-12-30,2025-01-26,27,20215.65,2160.2,Glosado,True,A41
+PRONT-00212,PAC-7499,Paciente 212,59,M,AVC Isquêmico,Amil,Exame Laboratorial,2023-12-21,2023-12-23,2,5335.45,408.73,Recurso Aprovado,True,N39
+PRONT-00213,PAC-7227,Paciente 213,28,F,DPOC,Particular,Consulta Médica,2024-07-20,2024-08-02,13,21876.47,0.0,Aprovado,True,J18
+PRONT-00214,PAC-7383,Paciente 214,58,F,Diabetes Mellitus Tipo 2,Bradesco Saúde,Consulta Médica,2023-06-07,2023-06-20,13,35728.02,0.0,Aprovado,False,S72
+PRONT-00215,PAC-9395,Paciente 215,70,M,Hipertensão Arterial,Bradesco Saúde,Cirurgia,2024-01-04,2024-01-29,25,13853.44,1601.28,Recurso Pendente,True,N39
+PRONT-00216,PAC-2387,Paciente 216,89,M,Sepse,SUS,Internação,2024-01-30,2024-01-31,1,14946.44,0.0,Aprovado,False,J44
+PRONT-00217,PAC-2036,Paciente 217,39,F,AVC Isquêmico,Amil,Cirurgia,2023-05-23,2023-06-01,9,15406.0,0.0,Aprovado,False,E11
+PRONT-00218,PAC-9123,Paciente 218,94,M,Insuficiência Renal Crônica,Bradesco Saúde,Internação,2024-01-05,2024-01-14,9,47239.0,0.0,Aprovado,False,I10
+PRONT-00219,PAC-6399,Paciente 219,74,F,Infecção do Trato Urinário,Particular,Exame de Imagem,2024-02-10,2024-02-21,11,42159.86,0.0,Aprovado,True,J18
+PRONT-00220,PAC-6228,Paciente 220,55,F,Sepse,Unimed,Cirurgia,2023-11-25,2023-12-15,20,47390.31,7580.75,Recurso Pendente,False,J18
+PRONT-00221,PAC-9939,Paciente 221,41,M,Insuficiência Renal Crônica,Particular,Internação,2024-02-07,2024-02-19,12,6137.45,0.0,Aprovado,False,J18
+PRONT-00222,PAC-7703,Paciente 222,81,M,AVC Isquêmico,Unimed,Cirurgia,2024-12-10,2024-12-13,3,41038.8,0.0,Aprovado,True,N18
+PRONT-00223,PAC-7566,Paciente 223,86,F,Fratura de Quadril,Bradesco Saúde,Home Care,2024-01-22,2024-01-25,3,22728.8,0.0,Aprovado,False,A41
+PRONT-00224,PAC-6816,Paciente 224,39,M,Sepse,Particular,Fisioterapia,2024-08-31,2024-09-21,21,45762.86,6264.06,Recurso Aprovado,False,N39
+PRONT-00225,PAC-9366,Paciente 225,84,M,Insuficiência Renal Crônica,SulAmérica,Exame Laboratorial,2024-03-16,2024-03-20,4,1022.11,0.0,Aprovado,False,A41
+PRONT-00226,PAC-5840,Paciente 226,71,M,Diabetes Mellitus Tipo 2,Particular,Internação,2023-06-04,2023-06-16,12,49886.28,0.0,Aprovado,False,J18
+PRONT-00227,PAC-6706,Paciente 227,78,M,Insuficiência Renal Crônica,Particular,Fisioterapia,2023-12-18,2024-01-02,15,39321.36,0.0,Aprovado,False,N39
+PRONT-00228,PAC-1370,Paciente 228,61,M,Insuficiência Cardíaca,Particular,Internação,2023-03-10,2023-03-20,10,2711.81,0.0,Aprovado,True,A41
+PRONT-00229,PAC-4798,Paciente 229,69,M,Insuficiência Cardíaca,Particular,Fisioterapia,2023-06-13,2023-06-24,11,28212.52,0.0,Aprovado,False,N18
+PRONT-00230,PAC-1072,Paciente 230,45,M,AVC Isquêmico,Particular,Home Care,2023-01-30,2023-02-23,24,30898.29,7949.24,Recurso Pendente,True,E11
+PRONT-00231,PAC-9019,Paciente 231,85,F,Sepse,Amil,Exame de Imagem,2024-07-03,2024-07-09,6,18606.75,1672.45,Recurso Aprovado,False,E11
+PRONT-00232,PAC-5873,Paciente 232,93,M,Insuficiência Cardíaca,SulAmérica,Consulta Médica,2023-12-23,2024-01-04,12,42353.13,0.0,Aprovado,True,J18
+PRONT-00233,PAC-3258,Paciente 233,91,F,Infecção do Trato Urinário,Unimed,Exame Laboratorial,2023-04-30,2023-05-06,6,18978.65,3529.31,Recurso Aprovado,True,A41
+PRONT-00234,PAC-1878,Paciente 234,63,M,Insuficiência Renal Crônica,Unimed,Internação,2023-06-20,2023-07-06,16,14797.32,5100.56,Recurso Aprovado,False,A41
+PRONT-00235,PAC-7809,Paciente 235,74,F,Insuficiência Cardíaca,Bradesco Saúde,Exame de Imagem,2024-06-01,2024-06-22,21,25001.01,0.0,Aprovado,True,I63
+PRONT-00236,PAC-3755,Paciente 236,76,F,Fratura de Quadril,SUS,Consulta Médica,2023-10-27,2023-10-29,2,14105.22,0.0,Aprovado,True,J18
+PRONT-00237,PAC-1681,Paciente 237,74,M,Infecção do Trato Urinário,Bradesco Saúde,Fisioterapia,2024-07-10,2024-08-06,27,49549.23,0.0,Aprovado,True,J18
+PRONT-00238,PAC-2425,Paciente 238,74,M,DPOC,Unimed,Home Care,2023-02-03,2023-02-18,15,13509.35,0.0,Aprovado,False,N18
+PRONT-00239,PAC-6747,Paciente 239,86,F,Sepse,SUS,Internação,2023-06-19,2023-07-09,20,7392.13,905.02,Glosado,False,J18
+PRONT-00240,PAC-2560,Paciente 240,35,F,Hipertensão Arterial,SulAmérica,Home Care,2023-10-24,2023-11-12,19,13733.48,0.0,Aprovado,True,J44
+PRONT-00241,PAC-7434,Paciente 241,80,M,Sepse,Particular,Cirurgia,2023-09-13,2023-09-18,5,35714.05,0.0,Aprovado,False,N18
+PRONT-00242,PAC-2525,Paciente 242,69,F,Pneumonia,Amil,Exame Laboratorial,2024-04-07,2024-04-10,3,31864.57,0.0,Aprovado,False,I10
+PRONT-00243,PAC-6869,Paciente 243,26,F,DPOC,Amil,Home Care,2023-04-06,2023-04-30,24,48621.44,0.0,Aprovado,True,S72
+PRONT-00244,PAC-3139,Paciente 244,90,F,Pneumonia,Particular,Home Care,2023-10-02,2023-10-13,11,41503.01,0.0,Aprovado,True,I10
+PRONT-00245,PAC-3035,Paciente 245,38,F,Insuficiência Renal Crônica,Bradesco Saúde,Exame Laboratorial,2023-04-12,2023-05-03,21,39302.54,0.0,Aprovado,True,J44
+PRONT-00246,PAC-5489,Paciente 246,29,F,AVC Isquêmico,Bradesco Saúde,Cirurgia,2024-10-27,2024-11-06,10,8369.38,0.0,Aprovado,True,I10
+PRONT-00247,PAC-4836,Paciente 247,72,M,Diabetes Mellitus Tipo 2,Bradesco Saúde,Internação,2024-02-10,2024-03-02,21,15622.71,0.0,Aprovado,False,E11
+PRONT-00248,PAC-1152,Paciente 248,19,F,Diabetes Mellitus Tipo 2,Amil,Fisioterapia,2023-05-16,2023-06-04,19,11696.45,0.0,Aprovado,True,S72
+PRONT-00249,PAC-2678,Paciente 249,31,F,Pneumonia,SulAmérica,Internação,2023-03-14,2023-03-22,8,19461.96,0.0,Aprovado,False,J44
+PRONT-00250,PAC-1138,Paciente 250,39,F,Pneumonia,Particular,Internação,2024-10-18,2024-11-09,22,7571.23,0.0,Aprovado,True,N18
+PRONT-00251,PAC-3017,Paciente 251,93,F,Pneumonia,Amil,Cirurgia,2024-09-22,2024-10-14,22,22398.0,8148.56,Glosado,True,I63
+PRONT-00252,PAC-5668,Paciente 252,21,F,DPOC,SUS,Exame de Imagem,2023-10-11,2023-11-01,21,4670.31,0.0,Aprovado,True,N18
+PRONT-00253,PAC-4921,Paciente 253,81,F,Diabetes Mellitus Tipo 2,Unimed,Exame Laboratorial,2023-10-30,2023-11-20,21,3201.17,0.0,Aprovado,True,A41
+PRONT-00254,PAC-7895,Paciente 254,64,M,Insuficiência Renal Crônica,Bradesco Saúde,Consulta Médica,2023-01-13,2023-01-25,12,46729.26,16415.28,Recurso Aprovado,True,I10
+PRONT-00255,PAC-5693,Paciente 255,82,F,Infecção do Trato Urinário,Particular,Exame Laboratorial,2023-09-26,2023-10-03,7,2471.43,806.31,Recurso Aprovado,True,A41
+PRONT-00256,PAC-3545,Paciente 256,86,F,Infecção do Trato Urinário,SUS,Fisioterapia,2024-07-04,2024-07-24,20,8057.68,625.74,Glosado,True,J18
+PRONT-00257,PAC-1948,Paciente 257,49,M,Infecção do Trato Urinário,Bradesco Saúde,Exame Laboratorial,2024-12-16,2024-12-30,14,36632.94,0.0,Aprovado,True,J18
+PRONT-00258,PAC-1185,Paciente 258,38,F,Pneumonia,SUS,Exame de Imagem,2024-11-13,2024-12-07,24,33073.59,1800.29,Glosado,False,J44
+PRONT-00259,PAC-2934,Paciente 259,21,F,Infecção do Trato Urinário,SulAmérica,Exame de Imagem,2024-01-16,2024-01-21,5,37613.93,0.0,Aprovado,True,J18
+PRONT-00260,PAC-9368,Paciente 260,64,M,Insuficiência Renal Crônica,SUS,Internação,2024-12-30,2025-01-18,19,31562.88,0.0,Aprovado,False,J44
+PRONT-00261,PAC-2889,Paciente 261,47,M,Hipertensão Arterial,Bradesco Saúde,Internação,2023-09-19,2023-10-14,25,5593.79,0.0,Aprovado,True,S72
+PRONT-00262,PAC-7870,Paciente 262,46,F,DPOC,Amil,Fisioterapia,2024-01-08,2024-01-21,13,46051.21,17781.28,Glosado,False,J18
+PRONT-00263,PAC-1862,Paciente 263,40,M,Fratura de Quadril,Bradesco Saúde,Exame Laboratorial,2023-03-21,2023-04-09,19,18954.0,0.0,Aprovado,True,S72
+PRONT-00264,PAC-8483,Paciente 264,19,F,DPOC,SulAmérica,Exame de Imagem,2023-10-17,2023-11-11,25,42319.9,0.0,Aprovado,False,I63
+PRONT-00265,PAC-4201,Paciente 265,87,M,Insuficiência Cardíaca,Bradesco Saúde,Exame Laboratorial,2024-04-20,2024-05-02,12,29788.7,0.0,Aprovado,True,I63
+PRONT-00266,PAC-1157,Paciente 266,60,M,Infecção do Trato Urinário,Particular,Fisioterapia,2024-07-08,2024-07-20,12,31979.12,0.0,Aprovado,False,E11
+PRONT-00267,PAC-1981,Paciente 267,36,F,Diabetes Mellitus Tipo 2,Bradesco Saúde,Internação,2023-07-30,2023-08-16,17,49164.23,0.0,Aprovado,False,N39
+PRONT-00268,PAC-2226,Paciente 268,93,M,Infecção do Trato Urinário,Particular,Internação,2024-04-14,2024-05-08,24,4702.67,454.89,Recurso Pendente,True,J18
+PRONT-00269,PAC-6345,Paciente 269,58,F,AVC Isquêmico,Unimed,Consulta Médica,2023-09-25,2023-10-23,28,16092.94,0.0,Aprovado,True,J44
+PRONT-00270,PAC-2978,Paciente 270,86,F,DPOC,Amil,Cirurgia,2024-08-21,2024-08-25,4,8192.82,1746.05,Recurso Pendente,False,J18
+PRONT-00271,PAC-1660,Paciente 271,45,F,Insuficiência Cardíaca,Bradesco Saúde,Fisioterapia,2023-05-03,2023-05-06,3,8301.96,0.0,Aprovado,True,N39
+PRONT-00272,PAC-3848,Paciente 272,21,F,Insuficiência Renal Crônica,SUS,Fisioterapia,2024-02-10,2024-02-27,17,2923.06,0.0,Aprovado,True,E11
+PRONT-00273,PAC-3141,Paciente 273,43,F,Pneumonia,Particular,Fisioterapia,2024-04-18,2024-04-22,4,40292.89,2183.27,Glosado,True,J18
+PRONT-00274,PAC-2506,Paciente 274,60,M,Hipertensão Arterial,Amil,Consulta Médica,2023-03-18,2023-03-19,1,49859.49,13765.98,Glosado,True,N18
+PRONT-00275,PAC-3831,Paciente 275,63,M,Insuficiência Cardíaca,SulAmérica,Cirurgia,2024-02-09,2024-02-25,16,1959.37,0.0,Aprovado,False,J44
+PRONT-00276,PAC-8848,Paciente 276,25,M,AVC Isquêmico,Amil,Internação,2023-02-05,2023-02-25,20,31149.24,4774.77,Recurso Pendente,False,I63
+PRONT-00277,PAC-1319,Paciente 277,66,F,Insuficiência Renal Crônica,SUS,Home Care,2024-10-20,2024-11-18,29,39961.3,15901.82,Recurso Aprovado,False,N39
+PRONT-00278,PAC-1427,Paciente 278,58,M,Hipertensão Arterial,SulAmérica,Consulta Médica,2024-08-02,2024-08-19,17,16419.42,0.0,Aprovado,False,A41
+PRONT-00279,PAC-4951,Paciente 279,52,M,DPOC,SUS,Home Care,2024-01-02,2024-01-27,25,29407.45,3113.33,Glosado,False,N39
+PRONT-00280,PAC-6878,Paciente 280,93,M,Pneumonia,SUS,Exame de Imagem,2023-06-27,2023-07-03,6,12209.28,0.0,Aprovado,True,I63
+PRONT-00281,PAC-2478,Paciente 281,25,M,Sepse,Unimed,Consulta Médica,2024-05-19,2024-06-06,18,15798.13,0.0,Aprovado,False,I10
+PRONT-00282,PAC-6582,Paciente 282,40,F,Hipertensão Arterial,Bradesco Saúde,Internação,2023-12-06,2024-01-05,30,30899.67,0.0,Aprovado,True,E11
+PRONT-00283,PAC-7481,Paciente 283,93,M,Pneumonia,SulAmérica,Cirurgia,2024-06-22,2024-07-20,28,18562.05,5505.29,Recurso Aprovado,True,J44
+PRONT-00284,PAC-6198,Paciente 284,40,F,DPOC,Particular,Exame de Imagem,2024-03-23,2024-04-18,26,32143.67,0.0,Aprovado,True,N18
+PRONT-00285,PAC-7415,Paciente 285,90,M,Insuficiência Cardíaca,SUS,Cirurgia,2023-11-11,2023-12-05,24,34580.67,10550.25,Recurso Aprovado,True,E11
+PRONT-00286,PAC-3750,Paciente 286,29,F,Insuficiência Renal Crônica,Bradesco Saúde,Cirurgia,2024-05-23,2024-05-28,5,16892.84,2895.15,Recurso Pendente,True,I63
+PRONT-00287,PAC-1020,Paciente 287,24,F,Insuficiência Renal Crônica,Particular,Exame Laboratorial,2024-12-10,2024-12-13,3,17848.82,0.0,Aprovado,True,N18
+PRONT-00288,PAC-2661,Paciente 288,79,M,Insuficiência Cardíaca,Amil,Consulta Médica,2024-05-19,2024-06-17,29,19246.27,0.0,Aprovado,True,J18
+PRONT-00289,PAC-3636,Paciente 289,27,M,Pneumonia,SUS,Exame de Imagem,2023-01-21,2023-02-01,11,13425.82,2277.46,Recurso Pendente,False,I10
+PRONT-00290,PAC-3573,Paciente 290,24,M,Pneumonia,Unimed,Internação,2024-03-17,2024-04-07,21,8667.36,0.0,Aprovado,False,A41
+PRONT-00291,PAC-2571,Paciente 291,24,F,Sepse,SUS,Home Care,2024-07-07,2024-07-16,9,33199.6,0.0,Aprovado,False,J44
+PRONT-00292,PAC-8869,Paciente 292,43,M,Hipertensão Arterial,Unimed,Internação,2023-02-25,2023-03-09,12,688.87,233.09,Recurso Aprovado,False,E11
+PRONT-00293,PAC-8715,Paciente 293,80,F,Diabetes Mellitus Tipo 2,Particular,Exame de Imagem,2024-04-29,2024-05-27,28,6217.69,0.0,Aprovado,False,J44
+PRONT-00294,PAC-8619,Paciente 294,51,M,AVC Isquêmico,SUS,Consulta Médica,2024-01-15,2024-02-13,29,19381.54,1271.74,Recurso Pendente,True,E11
+PRONT-00295,PAC-4727,Paciente 295,88,M,Infecção do Trato Urinário,SUS,Exame Laboratorial,2023-03-29,2023-04-20,22,17517.67,0.0,Aprovado,False,I63
+PRONT-00296,PAC-1568,Paciente 296,82,M,Diabetes Mellitus Tipo 2,Amil,Internação,2024-05-02,2024-05-12,10,4408.27,0.0,Aprovado,True,I63
+PRONT-00297,PAC-3422,Paciente 297,94,F,Pneumonia,Particular,Home Care,2023-07-17,2023-07-22,5,2612.46,755.25,Glosado,True,E11
+PRONT-00298,PAC-5525,Paciente 298,84,F,Hipertensão Arterial,Particular,Exame de Imagem,2024-02-02,2024-02-20,18,20169.07,0.0,Aprovado,False,E11
+PRONT-00299,PAC-2641,Paciente 299,31,M,AVC Isquêmico,SUS,Cirurgia,2024-02-29,2024-03-05,5,7835.89,0.0,Aprovado,False,J18
+PRONT-00300,PAC-1613,Paciente 300,40,F,Infecção do Trato Urinário,Unimed,Exame de Imagem,2024-01-28,2024-02-18,21,24536.45,0.0,Aprovado,False,I10
+PRONT-00301,PAC-1807,Paciente 301,78,F,Pneumonia,Bradesco Saúde,Cirurgia,2024-02-10,2024-03-10,29,44008.4,0.0,Aprovado,False,J18
+PRONT-00302,PAC-2609,Paciente 302,47,M,AVC Isquêmico,Particular,Exame Laboratorial,2023-10-15,2023-11-11,27,24835.15,0.0,Aprovado,False,J18
+PRONT-00303,PAC-8937,Paciente 303,84,F,Hipertensão Arterial,SUS,Home Care,2024-03-02,2024-03-22,20,32454.96,4023.98,Recurso Pendente,True,E11
+PRONT-00304,PAC-1474,Paciente 304,40,M,DPOC,Bradesco Saúde,Internação,2023-11-15,2023-12-08,23,25586.37,8902.86,Recurso Aprovado,True,S72
+PRONT-00305,PAC-9275,Paciente 305,68,M,Hipertensão Arterial,Unimed,Cirurgia,2023-02-21,2023-03-23,30,18338.57,3281.2,Recurso Pendente,False,S72
+PRONT-00306,PAC-6640,Paciente 306,38,F,Diabetes Mellitus Tipo 2,SulAmérica,Consulta Médica,2023-07-01,2023-07-29,28,23991.82,0.0,Aprovado,False,I10
+PRONT-00307,PAC-4626,Paciente 307,46,M,AVC Isquêmico,Particular,Exame Laboratorial,2023-06-16,2023-07-14,28,28826.77,0.0,Aprovado,True,I10
+PRONT-00308,PAC-5135,Paciente 308,95,F,AVC Isquêmico,Amil,Exame Laboratorial,2024-04-30,2024-05-30,30,7049.55,2328.49,Glosado,False,S72
+PRONT-00309,PAC-7506,Paciente 309,92,M,Hipertensão Arterial,SUS,Fisioterapia,2023-09-16,2023-09-23,7,23601.55,0.0,Aprovado,False,A41
+PRONT-00310,PAC-2771,Paciente 310,79,M,Pneumonia,SulAmérica,Fisioterapia,2024-10-24,2024-11-13,20,30647.98,0.0,Aprovado,False,J18
+PRONT-00311,PAC-5895,Paciente 311,42,M,Fratura de Quadril,Unimed,Consulta Médica,2023-09-25,2023-10-16,21,35699.14,0.0,Aprovado,False,N39
+PRONT-00312,PAC-5843,Paciente 312,51,F,Infecção do Trato Urinário,Amil,Fisioterapia,2024-11-28,2024-12-03,5,36203.52,0.0,Aprovado,True,I63
+PRONT-00313,PAC-8794,Paciente 313,63,F,Insuficiência Cardíaca,Particular,Exame de Imagem,2023-12-18,2024-01-11,24,35811.78,0.0,Aprovado,True,J18
+PRONT-00314,PAC-3999,Paciente 314,60,M,DPOC,SulAmérica,Internação,2023-04-10,2023-04-26,16,6833.23,0.0,Aprovado,False,N18
+PRONT-00315,PAC-2929,Paciente 315,78,M,Sepse,SUS,Exame de Imagem,2023-12-06,2023-12-18,12,13397.68,0.0,Aprovado,True,S72
+PRONT-00316,PAC-9680,Paciente 316,56,F,Hipertensão Arterial,Unimed,Internação,2023-07-19,2023-08-05,17,6430.89,0.0,Aprovado,True,N39
+PRONT-00317,PAC-3346,Paciente 317,58,M,Diabetes Mellitus Tipo 2,Amil,Cirurgia,2024-02-24,2024-03-14,19,44695.83,0.0,Aprovado,True,N39
+PRONT-00318,PAC-3762,Paciente 318,91,M,Insuficiência Renal Crônica,Bradesco Saúde,Internação,2024-10-11,2024-10-13,2,733.32,0.0,Aprovado,False,N18
+PRONT-00319,PAC-1618,Paciente 319,86,M,Pneumonia,Bradesco Saúde,Cirurgia,2024-02-18,2024-03-03,14,48283.73,0.0,Aprovado,True,I10
+PRONT-00320,PAC-6113,Paciente 320,34,M,Infecção do Trato Urinário,SUS,Exame de Imagem,2024-11-23,2024-11-24,1,31521.0,9227.26,Recurso Pendente,False,J44
+PRONT-00321,PAC-8469,Paciente 321,84,F,Infecção do Trato Urinário,Particular,Internação,2023-03-08,2023-04-04,27,2763.06,0.0,Aprovado,False,S72
+PRONT-00322,PAC-7609,Paciente 322,20,M,DPOC,Particular,Internação,2024-01-03,2024-01-28,25,9827.09,0.0,Aprovado,True,I10
+PRONT-00323,PAC-1612,Paciente 323,66,F,Fratura de Quadril,SUS,Consulta Médica,2024-08-26,2024-09-12,17,8864.74,0.0,Aprovado,True,E11
+PRONT-00324,PAC-7828,Paciente 324,74,F,Diabetes Mellitus Tipo 2,SUS,Cirurgia,2024-10-31,2024-11-27,27,1477.22,0.0,Aprovado,False,J44
+PRONT-00325,PAC-9524,Paciente 325,52,M,Infecção do Trato Urinário,Bradesco Saúde,Exame de Imagem,2023-07-30,2023-08-22,23,34444.13,6796.0,Glosado,True,J18
+PRONT-00326,PAC-9571,Paciente 326,43,F,Infecção do Trato Urinário,SulAmérica,Internação,2023-04-27,2023-05-23,26,5760.05,690.7,Recurso Pendente,True,A41
+PRONT-00327,PAC-6416,Paciente 327,48,M,Hipertensão Arterial,Particular,Consulta Médica,2024-05-23,2024-06-22,30,10780.85,0.0,Aprovado,True,S72
+PRONT-00328,PAC-4787,Paciente 328,76,F,AVC Isquêmico,Amil,Consulta Médica,2023-06-02,2023-06-05,3,39086.55,11853.06,Recurso Pendente,True,J44
+PRONT-00329,PAC-6123,Paciente 329,72,M,Diabetes Mellitus Tipo 2,Bradesco Saúde,Consulta Médica,2023-02-10,2023-03-10,28,14883.08,0.0,Aprovado,True,J44
+PRONT-00330,PAC-5395,Paciente 330,29,F,Pneumonia,Unimed,Consulta Médica,2023-12-03,2023-12-15,12,44779.12,0.0,Aprovado,False,N18
+PRONT-00331,PAC-8835,Paciente 331,71,M,Diabetes Mellitus Tipo 2,Unimed,Fisioterapia,2024-04-12,2024-04-21,9,41867.56,0.0,Aprovado,True,J44
+PRONT-00332,PAC-8178,Paciente 332,41,F,Pneumonia,SUS,Consulta Médica,2023-04-17,2023-05-01,14,45605.72,0.0,Aprovado,True,S72
+PRONT-00333,PAC-2037,Paciente 333,51,F,Hipertensão Arterial,Particular,Home Care,2024-05-14,2024-05-18,4,44435.9,0.0,Aprovado,True,N39
+PRONT-00334,PAC-8091,Paciente 334,49,F,Pneumonia,Particular,Fisioterapia,2024-06-15,2024-07-02,17,34567.96,0.0,Aprovado,False,J44
+PRONT-00335,PAC-9283,Paciente 335,78,F,Insuficiência Cardíaca,Bradesco Saúde,Home Care,2024-07-25,2024-08-23,29,49395.69,13593.18,Glosado,False,N39
+PRONT-00336,PAC-7203,Paciente 336,69,M,Diabetes Mellitus Tipo 2,Amil,Exame Laboratorial,2023-09-04,2023-09-15,11,48522.18,6208.28,Recurso Aprovado,False,E11
+PRONT-00337,PAC-1291,Paciente 337,31,F,Infecção do Trato Urinário,Bradesco Saúde,Exame de Imagem,2024-05-25,2024-06-09,15,16145.05,0.0,Aprovado,True,E11
+PRONT-00338,PAC-4389,Paciente 338,76,F,Pneumonia,Bradesco Saúde,Home Care,2024-09-10,2024-09-30,20,32058.14,0.0,Aprovado,True,S72
+PRONT-00339,PAC-6952,Paciente 339,75,M,Diabetes Mellitus Tipo 2,Particular,Internação,2023-12-06,2023-12-24,18,38487.11,0.0,Aprovado,True,N39
+PRONT-00340,PAC-9973,Paciente 340,84,F,Diabetes Mellitus Tipo 2,Bradesco Saúde,Internação,2023-12-30,2024-01-26,27,31866.23,0.0,Aprovado,False,J44
+PRONT-00341,PAC-4532,Paciente 341,76,M,Pneumonia,Bradesco Saúde,Home Care,2024-02-24,2024-02-28,4,13087.32,1207.45,Recurso Pendente,False,I10
+PRONT-00342,PAC-9260,Paciente 342,35,F,Hipertensão Arterial,SUS,Fisioterapia,2024-10-10,2024-11-06,27,33771.02,12228.96,Recurso Pendente,True,A41
+PRONT-00343,PAC-3903,Paciente 343,92,M,Insuficiência Cardíaca,Bradesco Saúde,Exame Laboratorial,2024-03-19,2024-04-15,27,29463.48,0.0,Aprovado,False,A41
+PRONT-00344,PAC-5067,Paciente 344,53,F,Pneumonia,SulAmérica,Exame Laboratorial,2024-01-29,2024-02-12,14,48985.29,0.0,Aprovado,True,J44
+PRONT-00345,PAC-5897,Paciente 345,88,F,Fratura de Quadril,Particular,Internação,2024-02-27,2024-03-18,20,35150.71,0.0,Aprovado,True,I63
+PRONT-00346,PAC-3173,Paciente 346,40,F,Diabetes Mellitus Tipo 2,SulAmérica,Exame de Imagem,2024-10-01,2024-10-24,23,14883.69,0.0,Aprovado,False,N18
+PRONT-00347,PAC-7920,Paciente 347,19,M,Hipertensão Arterial,Amil,Internação,2024-11-21,2024-12-15,24,44746.37,0.0,Aprovado,True,I10
+PRONT-00348,PAC-3399,Paciente 348,25,F,DPOC,SUS,Consulta Médica,2023-07-24,2023-08-02,9,37634.16,5657.0,Recurso Pendente,False,S72
+PRONT-00349,PAC-4675,Paciente 349,89,F,DPOC,SUS,Home Care,2023-04-15,2023-05-05,20,43467.75,0.0,Aprovado,False,I10
+PRONT-00350,PAC-6122,Paciente 350,88,M,Hipertensão Arterial,Particular,Cirurgia,2024-01-26,2024-02-08,13,21120.03,0.0,Aprovado,True,S72
+PRONT-00351,PAC-7025,Paciente 351,93,M,DPOC,SulAmérica,Exame Laboratorial,2023-08-19,2023-09-18,30,31872.53,0.0,Aprovado,True,E11
+PRONT-00352,PAC-5329,Paciente 352,34,M,Sepse,SulAmérica,Consulta Médica,2023-07-11,2023-07-17,6,36886.43,2368.92,Recurso Pendente,False,S72
+PRONT-00353,PAC-5934,Paciente 353,80,F,Diabetes Mellitus Tipo 2,Particular,Cirurgia,2024-12-27,2025-01-26,30,8162.88,1329.9,Glosado,True,J44
+PRONT-00354,PAC-2506,Paciente 354,62,M,DPOC,Particular,Cirurgia,2024-06-17,2024-06-20,3,39419.78,9463.82,Recurso Pendente,False,N39
+PRONT-00355,PAC-8780,Paciente 355,89,M,Diabetes Mellitus Tipo 2,Particular,Cirurgia,2023-10-28,2023-11-04,7,47540.26,0.0,Aprovado,False,I63
+PRONT-00356,PAC-7248,Paciente 356,32,F,AVC Isquêmico,SUS,Fisioterapia,2024-10-19,2024-11-08,20,45971.06,2940.17,Recurso Pendente,False,I10
+PRONT-00357,PAC-9335,Paciente 357,75,F,Hipertensão Arterial,SulAmérica,Fisioterapia,2024-06-13,2024-07-10,27,38639.47,0.0,Aprovado,True,N39
+PRONT-00358,PAC-9736,Paciente 358,18,M,DPOC,Particular,Fisioterapia,2024-06-10,2024-06-13,3,47436.49,18248.66,Recurso Aprovado,True,N18
+PRONT-00359,PAC-8130,Paciente 359,27,M,Hipertensão Arterial,Amil,Fisioterapia,2023-04-17,2023-04-24,7,27118.83,0.0,Aprovado,False,I10
+PRONT-00360,PAC-2154,Paciente 360,91,M,AVC Isquêmico,Amil,Exame Laboratorial,2023-03-31,2023-04-03,3,3186.27,0.0,Aprovado,False,N18
+PRONT-00361,PAC-9762,Paciente 361,18,M,Sepse,Bradesco Saúde,Fisioterapia,2024-03-19,2024-03-30,11,1336.1,0.0,Aprovado,True,N39
+PRONT-00362,PAC-2417,Paciente 362,54,F,Infecção do Trato Urinário,Amil,Home Care,2024-05-29,2024-06-02,4,14846.91,0.0,Aprovado,True,S72
+PRONT-00363,PAC-9941,Paciente 363,55,M,AVC Isquêmico,Particular,Home Care,2023-06-10,2023-06-28,18,11383.35,0.0,Aprovado,False,I10
+PRONT-00364,PAC-7456,Paciente 364,86,M,AVC Isquêmico,Unimed,Fisioterapia,2024-07-20,2024-08-17,28,27975.95,1448.05,Recurso Aprovado,False,I63
+PRONT-00365,PAC-3637,Paciente 365,41,M,Sepse,SulAmérica,Internação,2024-02-27,2024-03-27,29,32473.61,0.0,Aprovado,True,J44
+PRONT-00366,PAC-8557,Paciente 366,88,M,AVC Isquêmico,Particular,Consulta Médica,2024-11-18,2024-12-14,26,28580.99,8941.98,Recurso Aprovado,False,E11
+PRONT-00367,PAC-6851,Paciente 367,34,M,Diabetes Mellitus Tipo 2,SulAmérica,Exame de Imagem,2023-07-22,2023-08-15,24,29239.48,0.0,Aprovado,True,I63
+PRONT-00368,PAC-6008,Paciente 368,92,M,Sepse,SUS,Cirurgia,2023-11-22,2023-12-08,16,22806.98,0.0,Aprovado,False,N18
+PRONT-00369,PAC-8145,Paciente 369,53,F,Insuficiência Cardíaca,Particular,Fisioterapia,2023-06-22,2023-06-23,1,16004.13,0.0,Aprovado,False,S72
+PRONT-00370,PAC-2783,Paciente 370,40,M,AVC Isquêmico,Unimed,Exame de Imagem,2024-04-18,2024-05-03,15,18257.71,0.0,Aprovado,True,J18
+PRONT-00371,PAC-9309,Paciente 371,21,F,Sepse,Unimed,Consulta Médica,2024-10-03,2024-10-06,3,36507.56,0.0,Aprovado,False,A41
+PRONT-00372,PAC-5767,Paciente 372,35,F,Fratura de Quadril,SUS,Consulta Médica,2024-07-06,2024-07-22,16,32868.45,6158.71,Recurso Aprovado,False,N39
+PRONT-00373,PAC-3717,Paciente 373,83,M,Insuficiência Renal Crônica,Unimed,Internação,2024-05-29,2024-05-30,1,33302.59,0.0,Aprovado,True,S72
+PRONT-00374,PAC-2029,Paciente 374,51,F,DPOC,Bradesco Saúde,Fisioterapia,2024-01-03,2024-01-05,2,11331.55,0.0,Aprovado,True,A41
+PRONT-00375,PAC-1760,Paciente 375,23,F,Diabetes Mellitus Tipo 2,Particular,Exame de Imagem,2024-01-05,2024-01-18,13,23748.87,0.0,Aprovado,False,J18
+PRONT-00376,PAC-7201,Paciente 376,64,M,Fratura de Quadril,SulAmérica,Exame Laboratorial,2024-08-15,2024-09-02,18,28722.93,0.0,Aprovado,True,A41
+PRONT-00377,PAC-8898,Paciente 377,95,M,Fratura de Quadril,Unimed,Exame Laboratorial,2024-02-20,2024-03-03,12,40953.22,0.0,Aprovado,True,I63
+PRONT-00378,PAC-2938,Paciente 378,47,F,Pneumonia,Particular,Consulta Médica,2023-03-20,2023-04-06,17,32352.11,3733.98,Recurso Pendente,False,S72
+PRONT-00379,PAC-7732,Paciente 379,20,M,Hipertensão Arterial,Unimed,Exame de Imagem,2024-05-05,2024-05-12,7,29744.15,0.0,Aprovado,True,J44
+PRONT-00380,PAC-1916,Paciente 380,39,F,Insuficiência Cardíaca,SUS,Exame Laboratorial,2024-10-06,2024-10-23,17,2439.95,0.0,Aprovado,True,J18
+PRONT-00381,PAC-8891,Paciente 381,39,M,Infecção do Trato Urinário,SUS,Internação,2023-03-29,2023-04-05,7,22735.57,0.0,Aprovado,True,A41
+PRONT-00382,PAC-8429,Paciente 382,94,M,DPOC,Amil,Exame Laboratorial,2023-09-28,2023-10-04,6,36347.25,0.0,Aprovado,True,E11
+PRONT-00383,PAC-7877,Paciente 383,37,M,Insuficiência Cardíaca,Amil,Exame de Imagem,2023-01-17,2023-01-24,7,26374.21,0.0,Aprovado,True,A41
+PRONT-00384,PAC-3135,Paciente 384,95,M,Infecção do Trato Urinário,SUS,Exame Laboratorial,2024-05-30,2024-06-24,25,6317.06,0.0,Aprovado,False,I10
+PRONT-00385,PAC-8899,Paciente 385,66,F,Sepse,Particular,Home Care,2024-12-15,2025-01-01,17,21733.34,0.0,Aprovado,True,N18
+PRONT-00386,PAC-9908,Paciente 386,70,F,DPOC,Bradesco Saúde,Fisioterapia,2023-05-18,2023-05-27,9,24118.49,8457.6,Recurso Pendente,True,A41
+PRONT-00387,PAC-6175,Paciente 387,70,F,Diabetes Mellitus Tipo 2,Unimed,Exame Laboratorial,2023-05-01,2023-05-18,17,856.11,0.0,Aprovado,False,J18
+PRONT-00388,PAC-7511,Paciente 388,44,F,Fratura de Quadril,SUS,Exame Laboratorial,2024-07-02,2024-07-16,14,28451.18,0.0,Aprovado,True,N39
+PRONT-00389,PAC-6641,Paciente 389,68,M,Diabetes Mellitus Tipo 2,Particular,Internação,2024-07-26,2024-08-13,18,24446.13,0.0,Aprovado,False,J44
+PRONT-00390,PAC-1852,Paciente 390,38,F,Hipertensão Arterial,Bradesco Saúde,Home Care,2023-04-13,2023-04-20,7,25663.01,0.0,Aprovado,True,S72
+PRONT-00391,PAC-7075,Paciente 391,28,M,Infecção do Trato Urinário,Amil,Exame de Imagem,2024-09-06,2024-09-20,14,4862.96,0.0,Aprovado,False,I10
+PRONT-00392,PAC-5685,Paciente 392,42,M,Sepse,SUS,Exame de Imagem,2023-06-29,2023-07-20,21,24971.23,8682.46,Recurso Aprovado,True,J44
+PRONT-00393,PAC-3579,Paciente 393,29,F,Infecção do Trato Urinário,SulAmérica,Fisioterapia,2024-11-21,2024-11-23,2,18307.13,0.0,Aprovado,False,N18
+PRONT-00394,PAC-2124,Paciente 394,29,F,Fratura de Quadril,SUS,Cirurgia,2024-08-23,2024-08-30,7,26128.26,0.0,Aprovado,False,J18
+PRONT-00395,PAC-7618,Paciente 395,91,M,AVC Isquêmico,Unimed,Exame Laboratorial,2023-08-20,2023-09-09,20,48171.33,0.0,Aprovado,True,A41
+PRONT-00396,PAC-9409,Paciente 396,50,F,Insuficiência Renal Crônica,Amil,Exame de Imagem,2023-03-16,2023-04-02,17,15065.47,0.0,Aprovado,False,I63
+PRONT-00397,PAC-1448,Paciente 397,79,M,AVC Isquêmico,Bradesco Saúde,Exame Laboratorial,2023-12-14,2024-01-08,25,23213.0,0.0,Aprovado,True,I63
+PRONT-00398,PAC-1159,Paciente 398,51,M,AVC Isquêmico,Bradesco Saúde,Exame Laboratorial,2023-11-20,2023-12-04,14,47794.56,0.0,Aprovado,False,E11
+PRONT-00399,PAC-4580,Paciente 399,91,F,Insuficiência Cardíaca,Particular,Fisioterapia,2024-07-21,2024-08-20,30,9335.04,0.0,Aprovado,True,S72
+PRONT-00400,PAC-4387,Paciente 400,47,M,DPOC,SUS,Cirurgia,2023-07-24,2023-08-01,8,36903.74,0.0,Aprovado,True,E11
+PRONT-00401,PAC-9071,Paciente 401,18,M,Insuficiência Renal Crônica,SulAmérica,Exame de Imagem,2023-05-03,2023-06-02,30,4385.13,0.0,Aprovado,False,S72
+PRONT-00402,PAC-5591,Paciente 402,68,M,Sepse,Unimed,Consulta Médica,2024-08-11,2024-09-08,28,14099.29,4476.41,Recurso Aprovado,False,S72
+PRONT-00403,PAC-3863,Paciente 403,76,M,Fratura de Quadril,Amil,Cirurgia,2024-07-07,2024-07-09,2,25372.52,0.0,Aprovado,True,I10
+PRONT-00404,PAC-4066,Paciente 404,88,F,DPOC,SulAmérica,Exame Laboratorial,2024-11-21,2024-11-28,7,19281.69,3404.39,Recurso Pendente,False,N39
+PRONT-00405,PAC-7099,Paciente 405,64,F,AVC Isquêmico,Amil,Internação,2023-07-08,2023-07-24,16,21485.17,0.0,Aprovado,True,I63
+PRONT-00406,PAC-4212,Paciente 406,36,M,Insuficiência Renal Crônica,Bradesco Saúde,Internação,2023-04-13,2023-05-07,24,13862.48,2790.19,Recurso Pendente,False,S72
+PRONT-00407,PAC-6172,Paciente 407,80,F,AVC Isquêmico,SUS,Home Care,2023-05-18,2023-06-16,29,42544.8,0.0,Aprovado,True,N18
+PRONT-00408,PAC-2577,Paciente 408,75,F,AVC Isquêmico,SulAmérica,Cirurgia,2023-04-12,2023-05-05,23,8585.42,1193.39,Recurso Aprovado,False,N39
+PRONT-00409,PAC-4259,Paciente 409,91,M,AVC Isquêmico,SulAmérica,Cirurgia,2023-01-21,2023-02-04,14,6501.26,0.0,Aprovado,False,S72
+PRONT-00410,PAC-3373,Paciente 410,39,F,Infecção do Trato Urinário,Particular,Exame de Imagem,2023-03-22,2023-04-04,13,30876.36,0.0,Aprovado,False,E11
+PRONT-00411,PAC-5773,Paciente 411,52,F,AVC Isquêmico,Amil,Home Care,2023-03-23,2023-03-29,6,17509.46,0.0,Aprovado,False,A41
+PRONT-00412,PAC-3048,Paciente 412,48,F,Diabetes Mellitus Tipo 2,Unimed,Internação,2024-04-06,2024-04-20,14,8782.25,0.0,Aprovado,False,E11
+PRONT-00413,PAC-1881,Paciente 413,21,F,Fratura de Quadril,Bradesco Saúde,Consulta Médica,2023-04-08,2023-04-11,3,46871.29,0.0,Aprovado,False,J44
+PRONT-00414,PAC-4757,Paciente 414,49,F,Insuficiência Renal Crônica,Particular,Internação,2023-03-28,2023-04-18,21,46613.68,0.0,Aprovado,True,A41
+PRONT-00415,PAC-6328,Paciente 415,78,F,Fratura de Quadril,SulAmérica,Exame de Imagem,2023-06-24,2023-06-25,1,2240.17,0.0,Aprovado,False,J44
+PRONT-00416,PAC-8126,Paciente 416,85,F,Pneumonia,Amil,Exame de Imagem,2024-12-15,2025-01-02,18,9263.31,0.0,Aprovado,True,E11
+PRONT-00417,PAC-5973,Paciente 417,19,M,Fratura de Quadril,Unimed,Cirurgia,2024-03-28,2024-04-07,10,18606.27,0.0,Aprovado,False,S72
+PRONT-00418,PAC-8816,Paciente 418,56,M,Infecção do Trato Urinário,SulAmérica,Exame de Imagem,2024-07-01,2024-07-02,1,34544.61,0.0,Aprovado,True,I10
+PRONT-00419,PAC-8161,Paciente 419,68,M,Insuficiência Cardíaca,Particular,Fisioterapia,2024-07-15,2024-07-27,12,9834.26,0.0,Aprovado,False,N18
+PRONT-00420,PAC-9464,Paciente 420,52,F,Fratura de Quadril,SulAmérica,Exame Laboratorial,2023-08-14,2023-08-23,9,4420.88,0.0,Aprovado,True,E11
+PRONT-00421,PAC-8418,Paciente 421,52,F,DPOC,SulAmérica,Consulta Médica,2023-07-06,2023-07-11,5,14834.97,0.0,Aprovado,True,I10
+PRONT-00422,PAC-8183,Paciente 422,19,M,Diabetes Mellitus Tipo 2,Unimed,Consulta Médica,2024-07-01,2024-07-02,1,9703.91,1399.48,Recurso Aprovado,False,I63
+PRONT-00423,PAC-7084,Paciente 423,77,M,Pneumonia,Bradesco Saúde,Home Care,2023-12-17,2023-12-31,14,15923.05,0.0,Aprovado,True,I10
+PRONT-00424,PAC-3975,Paciente 424,42,F,Infecção do Trato Urinário,Bradesco Saúde,Consulta Médica,2023-09-30,2023-10-25,25,19924.88,0.0,Aprovado,True,N18
+PRONT-00425,PAC-9538,Paciente 425,44,F,Infecção do Trato Urinário,Particular,Cirurgia,2024-03-29,2024-04-06,8,37012.14,7820.37,Glosado,False,J44
+PRONT-00426,PAC-9534,Paciente 426,33,F,Insuficiência Renal Crônica,Particular,Cirurgia,2024-10-06,2024-10-30,24,2588.2,0.0,Aprovado,True,N39
+PRONT-00427,PAC-4866,Paciente 427,73,F,Hipertensão Arterial,Unimed,Home Care,2023-02-23,2023-03-23,28,33501.39,0.0,Aprovado,False,E11
+PRONT-00428,PAC-8786,Paciente 428,94,M,Pneumonia,Bradesco Saúde,Internação,2024-02-10,2024-03-07,26,12532.92,0.0,Aprovado,True,S72
+PRONT-00429,PAC-1983,Paciente 429,25,F,Insuficiência Cardíaca,Particular,Exame de Imagem,2023-04-04,2023-04-26,22,31122.92,0.0,Aprovado,True,J44
+PRONT-00430,PAC-6690,Paciente 430,74,M,Hipertensão Arterial,Particular,Exame Laboratorial,2024-05-14,2024-05-22,8,16178.61,0.0,Aprovado,False,J44
+PRONT-00431,PAC-5828,Paciente 431,87,F,DPOC,SUS,Internação,2023-09-14,2023-10-13,29,2454.68,0.0,Aprovado,False,N39
+PRONT-00432,PAC-3627,Paciente 432,26,M,Insuficiência Renal Crônica,SulAmérica,Home Care,2024-04-24,2024-05-03,9,43449.26,0.0,Aprovado,False,A41
+PRONT-00433,PAC-7210,Paciente 433,41,M,Sepse,SulAmérica,Home Care,2024-01-11,2024-01-26,15,535.63,0.0,Aprovado,True,N39
+PRONT-00434,PAC-4110,Paciente 434,85,F,Fratura de Quadril,Unimed,Exame de Imagem,2023-03-06,2023-03-28,22,48374.58,0.0,Aprovado,False,N39
+PRONT-00435,PAC-3126,Paciente 435,40,M,DPOC,Bradesco Saúde,Exame Laboratorial,2024-02-24,2024-03-16,21,16440.19,4613.31,Glosado,True,E11
+PRONT-00436,PAC-9026,Paciente 436,85,F,Hipertensão Arterial,SulAmérica,Internação,2023-02-02,2023-02-21,19,32266.71,0.0,Aprovado,True,I10
+PRONT-00437,PAC-2310,Paciente 437,77,M,Pneumonia,SUS,Fisioterapia,2023-08-02,2023-08-23,21,24824.57,0.0,Aprovado,False,N39
+PRONT-00438,PAC-1666,Paciente 438,27,F,Diabetes Mellitus Tipo 2,Unimed,Exame de Imagem,2024-12-26,2024-12-28,2,41270.33,0.0,Aprovado,True,E11
+PRONT-00439,PAC-3931,Paciente 439,89,F,Diabetes Mellitus Tipo 2,Particular,Exame de Imagem,2023-08-25,2023-09-12,18,19573.89,5478.86,Recurso Aprovado,False,S72
+PRONT-00440,PAC-7579,Paciente 440,82,F,Insuficiência Cardíaca,SUS,Exame de Imagem,2024-12-20,2025-01-11,22,21640.21,7084.17,Recurso Aprovado,False,N39
+PRONT-00441,PAC-7090,Paciente 441,70,F,Pneumonia,SUS,Internação,2023-11-19,2023-12-07,18,49577.42,0.0,Aprovado,True,N18
+PRONT-00442,PAC-8412,Paciente 442,75,F,Hipertensão Arterial,Particular,Consulta Médica,2024-07-17,2024-08-16,30,37356.63,0.0,Aprovado,False,I10
+PRONT-00443,PAC-5920,Paciente 443,46,M,Pneumonia,Bradesco Saúde,Home Care,2024-06-14,2024-06-19,5,49673.89,0.0,Aprovado,False,A41
+PRONT-00444,PAC-2544,Paciente 444,22,F,Pneumonia,Unimed,Internação,2024-06-07,2024-06-25,18,28748.08,0.0,Aprovado,False,N39
+PRONT-00445,PAC-2505,Paciente 445,91,F,Sepse,Unimed,Fisioterapia,2024-08-19,2024-08-27,8,12033.21,0.0,Aprovado,True,N39
+PRONT-00446,PAC-2562,Paciente 446,94,F,Hipertensão Arterial,Particular,Home Care,2024-05-09,2024-05-15,6,24669.68,0.0,Aprovado,False,E11
+PRONT-00447,PAC-8115,Paciente 447,71,M,DPOC,Particular,Fisioterapia,2023-02-27,2023-03-29,30,38659.62,0.0,Aprovado,True,N18
+PRONT-00448,PAC-3450,Paciente 448,59,M,Insuficiência Cardíaca,Bradesco Saúde,Fisioterapia,2023-02-25,2023-03-07,10,26456.98,0.0,Aprovado,False,S72
+PRONT-00449,PAC-3425,Paciente 449,34,F,Diabetes Mellitus Tipo 2,Amil,Exame de Imagem,2024-09-01,2024-09-20,19,25484.1,3858.91,Recurso Pendente,True,A41
+PRONT-00450,PAC-3136,Paciente 450,35,F,Fratura de Quadril,Unimed,Exame Laboratorial,2024-02-13,2024-02-22,9,4711.41,0.0,Aprovado,False,I63
+PRONT-00451,PAC-4970,Paciente 451,27,F,Infecção do Trato Urinário,SulAmérica,Fisioterapia,2024-07-28,2024-08-17,20,49855.4,0.0,Aprovado,True,E11
+PRONT-00452,PAC-6254,Paciente 452,62,M,AVC Isquêmico,Unimed,Cirurgia,2024-11-18,2024-12-02,14,21465.26,0.0,Aprovado,False,J44
+PRONT-00453,PAC-2405,Paciente 453,32,M,DPOC,SUS,Internação,2024-03-27,2024-03-29,2,46248.55,13406.33,Glosado,False,I10
+PRONT-00454,PAC-8719,Paciente 454,20,F,DPOC,Particular,Exame de Imagem,2023-12-18,2024-01-10,23,40311.9,0.0,Aprovado,True,I63
+PRONT-00455,PAC-3315,Paciente 455,20,F,Sepse,Particular,Exame de Imagem,2024-07-13,2024-07-30,17,37642.58,0.0,Aprovado,True,J18
+PRONT-00456,PAC-5444,Paciente 456,24,F,Hipertensão Arterial,Bradesco Saúde,Exame Laboratorial,2023-06-24,2023-06-26,2,14558.67,0.0,Aprovado,False,N39
+PRONT-00457,PAC-7332,Paciente 457,47,F,Fratura de Quadril,Particular,Consulta Médica,2023-04-21,2023-04-22,1,14978.53,0.0,Aprovado,False,S72
+PRONT-00458,PAC-1352,Paciente 458,23,M,Fratura de Quadril,SulAmérica,Cirurgia,2024-09-03,2024-09-21,18,4857.02,1886.35,Recurso Aprovado,False,N18
+PRONT-00459,PAC-5953,Paciente 459,48,F,Hipertensão Arterial,Particular,Cirurgia,2023-06-10,2023-06-11,1,17665.61,0.0,Aprovado,False,I10
+PRONT-00460,PAC-7436,Paciente 460,35,M,Infecção do Trato Urinário,SUS,Fisioterapia,2024-07-22,2024-07-31,9,11666.34,0.0,Aprovado,True,N18
+PRONT-00461,PAC-6395,Paciente 461,75,M,DPOC,Particular,Internação,2023-09-04,2023-09-23,19,8061.08,0.0,Aprovado,True,J44
+PRONT-00462,PAC-3215,Paciente 462,73,M,Sepse,Unimed,Cirurgia,2023-11-13,2023-12-06,23,35404.25,0.0,Aprovado,True,A41
+PRONT-00463,PAC-3384,Paciente 463,21,F,Infecção do Trato Urinário,Amil,Cirurgia,2024-06-29,2024-07-23,24,6360.17,0.0,Aprovado,False,J18
+PRONT-00464,PAC-5372,Paciente 464,95,M,Sepse,Unimed,Internação,2023-06-05,2023-06-30,25,9802.71,580.02,Recurso Aprovado,True,N39
+PRONT-00465,PAC-7126,Paciente 465,41,F,Insuficiência Renal Crônica,Amil,Internação,2023-03-23,2023-04-15,23,39101.4,13534.89,Recurso Pendente,True,I63
+PRONT-00466,PAC-5421,Paciente 466,70,M,DPOC,Unimed,Consulta Médica,2023-08-20,2023-08-22,2,20725.16,0.0,Aprovado,True,S72
+PRONT-00467,PAC-5043,Paciente 467,72,F,Hipertensão Arterial,SUS,Fisioterapia,2024-09-23,2024-10-09,16,34549.2,0.0,Aprovado,False,N39
+PRONT-00468,PAC-9784,Paciente 468,85,M,Fratura de Quadril,Bradesco Saúde,Exame Laboratorial,2024-02-08,2024-02-28,20,46987.39,0.0,Aprovado,False,I10
+PRONT-00469,PAC-1643,Paciente 469,89,F,Fratura de Quadril,Particular,Consulta Médica,2023-09-09,2023-09-26,17,27124.52,0.0,Aprovado,True,J18
+PRONT-00470,PAC-5684,Paciente 470,77,M,Infecção do Trato Urinário,SulAmérica,Exame de Imagem,2024-03-26,2024-04-08,13,44277.68,0.0,Aprovado,True,A41
+PRONT-00471,PAC-9202,Paciente 471,32,M,Sepse,Particular,Exame de Imagem,2023-05-26,2023-06-10,15,41579.73,0.0,Aprovado,True,N18
+PRONT-00472,PAC-4308,Paciente 472,76,M,AVC Isquêmico,SulAmérica,Fisioterapia,2024-02-28,2024-03-10,11,22818.85,5855.55,Recurso Aprovado,True,E11
+PRONT-00473,PAC-2397,Paciente 473,85,F,Fratura de Quadril,SUS,Internação,2023-04-04,2023-04-08,4,35458.22,0.0,Aprovado,False,A41
+PRONT-00474,PAC-3459,Paciente 474,38,M,Insuficiência Cardíaca,Particular,Consulta Médica,2024-01-25,2024-01-27,2,38528.89,0.0,Aprovado,False,J18
+PRONT-00475,PAC-3960,Paciente 475,33,M,DPOC,Bradesco Saúde,Exame de Imagem,2023-11-13,2023-12-07,24,38547.21,0.0,Aprovado,False,I10
+PRONT-00476,PAC-1094,Paciente 476,95,F,DPOC,Unimed,Exame de Imagem,2024-04-14,2024-04-30,16,42842.85,0.0,Aprovado,False,S72
+PRONT-00477,PAC-5009,Paciente 477,88,F,Sepse,Particular,Exame de Imagem,2024-02-24,2024-03-10,15,4430.54,0.0,Aprovado,True,I10
+PRONT-00478,PAC-3381,Paciente 478,22,F,Pneumonia,Bradesco Saúde,Consulta Médica,2023-07-09,2023-07-14,5,3225.66,0.0,Aprovado,True,N18
+PRONT-00479,PAC-3906,Paciente 479,76,F,Hipertensão Arterial,Bradesco Saúde,Home Care,2023-07-02,2023-07-08,6,33768.48,0.0,Aprovado,False,N39
+PRONT-00480,PAC-2063,Paciente 480,55,F,Insuficiência Cardíaca,Bradesco Saúde,Fisioterapia,2024-01-13,2024-02-11,29,19257.5,3843.09,Recurso Aprovado,False,N39
+PRONT-00481,PAC-1953,Paciente 481,31,M,Insuficiência Renal Crônica,Particular,Fisioterapia,2024-06-23,2024-07-07,14,26469.99,0.0,Aprovado,False,N18
+PRONT-00482,PAC-6797,Paciente 482,34,F,Fratura de Quadril,Particular,Fisioterapia,2024-09-15,2024-10-13,28,16166.18,0.0,Aprovado,False,S72
+PRONT-00483,PAC-4171,Paciente 483,18,M,Hipertensão Arterial,Amil,Fisioterapia,2023-07-04,2023-08-02,29,30665.59,0.0,Aprovado,True,I63
+PRONT-00484,PAC-4478,Paciente 484,19,M,AVC Isquêmico,SulAmérica,Home Care,2024-09-22,2024-10-06,14,20995.04,0.0,Aprovado,True,J18
+PRONT-00485,PAC-2865,Paciente 485,60,F,Infecção do Trato Urinário,Particular,Exame de Imagem,2023-11-04,2023-11-21,17,27724.68,0.0,Aprovado,True,J44
+PRONT-00486,PAC-8849,Paciente 486,78,M,Insuficiência Cardíaca,Amil,Internação,2023-07-18,2023-07-29,11,41774.35,0.0,Aprovado,False,A41
+PRONT-00487,PAC-1917,Paciente 487,84,F,Sepse,Particular,Fisioterapia,2023-12-10,2023-12-25,15,39307.46,0.0,Aprovado,False,A41
+PRONT-00488,PAC-6793,Paciente 488,26,M,AVC Isquêmico,Bradesco Saúde,Cirurgia,2024-07-02,2024-07-03,1,10808.99,0.0,Aprovado,False,A41
+PRONT-00489,PAC-6152,Paciente 489,22,F,Infecção do Trato Urinário,Bradesco Saúde,Exame Laboratorial,2023-06-19,2023-07-08,19,30481.61,2770.64,Recurso Pendente,True,N39
+PRONT-00490,PAC-7131,Paciente 490,22,M,Diabetes Mellitus Tipo 2,Amil,Exame de Imagem,2024-04-07,2024-05-04,27,47560.97,7410.54,Glosado,True,S72
+PRONT-00491,PAC-9579,Paciente 491,57,F,Insuficiência Cardíaca,Bradesco Saúde,Home Care,2024-05-27,2024-06-01,5,9915.48,0.0,Aprovado,True,I63
+PRONT-00492,PAC-2897,Paciente 492,18,F,Hipertensão Arterial,Particular,Home Care,2023-02-07,2023-02-22,15,19685.62,0.0,Aprovado,True,N39
+PRONT-00493,PAC-6119,Paciente 493,20,F,DPOC,SulAmérica,Internação,2024-04-23,2024-05-22,29,2783.92,0.0,Aprovado,True,J18
+PRONT-00494,PAC-2927,Paciente 494,52,M,Insuficiência Cardíaca,SulAmérica,Consulta Médica,2023-10-11,2023-10-29,18,16297.91,0.0,Aprovado,True,A41
+PRONT-00495,PAC-6218,Paciente 495,52,M,AVC Isquêmico,SUS,Internação,2024-06-10,2024-06-14,4,10725.58,0.0,Aprovado,True,E11
+PRONT-00496,PAC-1831,Paciente 496,34,M,Insuficiência Renal Crônica,Particular,Consulta Médica,2023-11-15,2023-12-05,20,44666.03,0.0,Aprovado,True,N18
+PRONT-00497,PAC-8304,Paciente 497,63,F,Pneumonia,Unimed,Fisioterapia,2023-02-25,2023-02-28,3,21610.05,5589.28,Recurso Aprovado,True,S72
+PRONT-00498,PAC-8672,Paciente 498,30,F,AVC Isquêmico,Particular,Fisioterapia,2024-08-04,2024-08-09,5,5099.35,0.0,Aprovado,False,S72
+PRONT-00499,PAC-5227,Paciente 499,64,F,Insuficiência Cardíaca,Particular,Fisioterapia,2023-08-26,2023-09-03,8,7614.22,0.0,Aprovado,False,N39
+PRONT-00500,PAC-6758,Paciente 500,79,F,Insuficiência Cardíaca,SulAmérica,Home Care,2024-04-09,2024-04-25,16,1998.07,0.0,Aprovado,False,J44

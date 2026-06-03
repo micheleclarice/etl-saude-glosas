@@ -1,0 +1,21 @@
+[2026-05-31 14:57:42] =======================================================
+[2026-05-31 14:57:42] 🚀 PIPELINE ETL DE SAÚDE — INICIANDO
+[2026-05-31 14:57:42] =======================================================
+[2026-05-31 14:57:42] EXTRACT | Lendo arquivo: data/raw/prontuarios_raw.csv
+[2026-05-31 14:57:42] EXTRACT | 500 registros carregados | 16 colunas
+[2026-05-31 14:57:42] EXTRACT | Bronze salvo em data/processed/bronze_prontuarios.parquet
+[2026-05-31 14:57:42] TRANSFORM | Iniciando limpeza e enriquecimento
+[2026-05-31 14:57:42] TRANSFORM | Duplicatas removidas: 0
+[2026-05-31 14:57:42] TRANSFORM | Silver pronto: 500 registros válidos
+[2026-05-31 14:57:42] TRANSFORM | Silver salvo em data/processed/silver_prontuarios.parquet
+[2026-05-31 14:57:42] LOAD | Gerando indicadores Gold (agregações analíticas)
+[2026-05-31 14:57:42] LOAD | Gold salvo em data/processed/gold_indicadores_glosa.parquet | 142 linhas de indicadores
+[2026-05-31 14:57:42] ───────────────────────────────────────────────────────
+[2026-05-31 14:57:42] 📊 RESUMO EXECUTIVO DO PIPELINE
+[2026-05-31 14:57:42]    Prontuários processados : 500
+[2026-05-31 14:57:42]    Total cobrado           : R$ 12,187,969.72
+[2026-05-31 14:57:42]    Total glosado           : R$ 738,259.41
+[2026-05-31 14:57:42]    Taxa de glosa geral     : 6.06%
+[2026-05-31 14:57:42]    Casos de alto risco     : 33
+[2026-05-31 14:57:42] ───────────────────────────────────────────────────────
+[2026-05-31 14:57:42] ✅ PIPELINE CONCLUÍDO COM SUCESSO
